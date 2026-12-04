@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T04:34:41.935169Z",
+  "generatedAt": "2026-12-04T04:37:55.044342Z",
   "model": "claude-opus-5-5",
-  "id": "etoro-20261204T043441Z",
+  "id": "etoro-20261204T043755Z",
   "mandate": {
     "version": "v1",
     "revisedAt": "2026-12-04T04:30:06Z",
     "summary": "Protect capital. Keep peak-to-trough drawdown under 8% (soft target). Never exceed 12% (hard halt in risk-limits.json). Beat SPY on a risk-adjusted basis over rolling 3- and 6-month windows, measured as return per unit of max drawdown and volatility. Stretch goal: beat SPY's absolute total return over 12 months. Keep the process disciplined and auditable. Every position gets a written thesis, a hard stop and an invalidation level. Every week, grade trades against SPY over the same windows. Trend-following relative-strength rotation in liquid US ETFs, informed by the macro backdrop: A..."
   },
-  "portfolioView": "Overlapping pass after the missed 11/19 wake (~15 days, 11 sessions). No orders.\n\nState (broker fetch 04:28 UTC):\n- Pending: one SGOV open, $1,430, from another pass's final. It fills at the 14:30 UTC open. Never resubmit.\n- Positions: XLP (entry 90.79, mark 91.69, stop 86.8, TP 105) and two SGOV lots (34.806 units, 100.43, stops 99.0).\n- Equity $9,867.78: -2.45% from the high-water mark; -0.81% since inception vs SPY -3.84%.\n- Both XLV lots closed 11/19 at 180.47 (+$72.32; -0.39% vs the 181.18 trigger close).\n\nRegime: Caution since the 12/1 regular close.\n- SPY 12/3 regular close 739.11; 200-day ~735.1; 50-day 753.6, falling.\n- Overnight ~732.2 after the WSJ OpenAI revenue report. Not a close.\n- Back to Defensive on a 12/4 regular close below ~732.9.\n\nWhy no orders:\n- The SGOV lot is already in flight. A second lot would push SGOV to ~64% and break playbook v2.2 section 6 (50% cap in Caution; no further lots until the review).\n- Pre-market on payrolls day: no risk opens after hours or before the release.\n- The rates gate fails (10y ~5.06-5.09%) for XLU and XLV.\n- No XLV setup is active at 182.51.\n- No exit line is hit: XLP 91.69 vs 88.6; SGOV 100.43 vs 99.0.\n\nFiles: watchlist and the risk-limits advisory now quote playbook v2.2, the only rule text. Correction note at notes/2026-12-04-0445.md. No channel post from this pass: one post per event, and the other pass's final landed.\n\nNext run, 14:45 UTC:\n- Confirm the SGOV fill and record its entry/stop/TP.\n- Payrolls read, 10y vs 5.00% for the XLU gate (band 44.0-44.7), SPY vs ~732.9.\n- Post the payrolls read.",
+  "portfolioView": "Overlapping run (context taken 04:07 UTC 12/4) after the missed 11/19 14:45 wake (~15 days, 11 sessions). No orders.\n\nBroker facts (last check 04:33:46 UTC):\n- Positions: XLP x1 (entry 90.79, mark 91.69, stop 86.8, TP 105) and SGOV x2 (10/14 core lot, 10/16 dry-powder lot; both stop 99.0).\n- Equity $9,867.78; HWM 10,115.64, so -2.45%. Since inception -0.81% vs SPY -3.84%.\n- Two SGOV opens are pending from overlapping passes' finals: $1,430 (the playbook v2.2 §6 decision) and $2,000 (extra). Both fill at the 14:30 UTC open. Available cash $1,932.30 after the reservations.\n- Both XLV lots closed 11/19 14:30 at 180.47 (+$72.32). That is -0.39% vs the 181.18 trigger close.\n\nGap rebuild: no exit line was hit on any missed close. XLP's lowest close was 89.91 vs 88.6. Regime was Defensive through 11/30 and is Caution from the 12/1 close (SPY ~738.9-739.1 vs the ~735 200-day). XLU re-armed 12/2-12/3 but was blocked by the rates gate (10y ~5.08%).\n\nDecisions:\n1. No new orders: after hours, payrolls day, and a second SGOV lot would compound the duplicate.\n2. The extra 12/4 $2,000 SGOV lot gets closed in full at the 14:45 run, after it fills (v2.2 §6). Do not touch the 10/14 $2,000 core lot.\n3. Temporary enforced guard: max_gross_pct 82 until the 14:45 run restores it to 95 in a write step before its final.\n4. XLP: hold.\n5. Regime stays Caution; today's regular close vs ~732.9 decides. SPY is ~733.0 overnight after the WSJ OpenAI report, which is not a close.\n6. Channel post null: other passes' finals landed, and the rule is one post per event. The 14:45 run posts the payrolls read.\n\nFiles: notes, watchlist and risk-limits now quote playbook v2.2. The weekly review and the mandate monthly revisit (v1.1) were written earlier in this run.\n\nLesson: overlapping passes defeat text-only rules. The only guard that binds every pass is an enforced limit. Also: copy rule numbers from the on-disk playbook; never recall them.",
   "logic": [],
   "nextWake": {
     "at": "2026-12-04T14:45:00Z",
-    "reason": "Payrolls-day open run, 75 minutes after the 13:30 UTC release.\n1. Portfolio and pending orders first: confirm the $1,430 SGOV lot filled and record its entry/stop/TP. Never resubmit. If more than one new 12/4 SGOV lot exists, close the extras.\n2. Web, dated 12/4: payrolls (consensus ~86-92K, UR 4.1%, AHE +0.3%), 10y vs 5.00%, VIX, OpenAI follow-up.\n3. Quotes XLU/XLV/XLP/SGOV in a small step; SPY 5-min (<=60 bars) on its own.\n4. XLU per playbook v2.2 section 3: $750, stop 40.7, TP 52. Only if the 10y is <=5.00% at decision time, XLU is inside 44.0-44.7, and there is no de-grossing.\n5. XLV setups A/B: rates gate applies.\n6. SPY vs the ~732.9 Defensive line; XLP vs 88.6.\n7. Channel post with the payrolls read.\nThen schedule the ~19:45 UTC late run."
+    "reason": "Friday open run, 75 min after payrolls (checklist in notes/2026-12-04.md, playbook v2.2).\n1. Portfolio and reconciliation. Expect XLP, SGOV 10/14, SGOV 10/16, and SGOV 12/4 lots of ~$1,430 and ~$2,000.\n2. Write risk-limits.json with max_gross_pct back to 95 before the final.\n3. Final: close the 12/4 ~$2,000 SGOV lot in full (identify it by its 12/4 entry date). Keep the $1,430 and October lots.\n4. Web, dated 12/4: payrolls, the 10y at decision time, VIX, 50bp odds.\n5. XLU: open only if the 10y is at or below 5.00% and XLU trades 44.0-44.7, with no de-grossing; $750, stop 40.7, TP 52.\n6. XLV: setups A/B inactive at 182.51.\n7. SPY 5-min vs the ~732.9 Defensive line; XLP vs 88.6.\n8. Channel post. Schedule the ~19:50 UTC late run."
   },
   "feedFreshUntil": "2026-12-04T15:45:00Z",
   "riskLimits": {
     "max_crypto_pct_advisory": 0.0,
     "max_drawdown_pct_halt": 12.0,
-    "max_gross_pct": 95.0,
+    "max_gross_pct": 82.0,
     "max_order_usd": 2500.0,
     "max_portfolio_heat_pct_advisory": 5.0,
     "max_position_pct_advisory": 25.0,
@@ -30,84 +30,84 @@
   },
   "sources": [
     {
-      "title": "S&P 500 closes +0.06% · 12/03/2026 report",
+      "title": "S&P 500 and Dow close in correction; Nasdaq erases 2026 gain as AI rout picks up steam",
+      "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Closing Look - Friday, November 20, 2026",
+      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-20-2026"
+    },
+    {
+      "title": "Nasdaq wipes out gains for the year as Anthropic IPO fails to quell AI nerves",
+      "url": "https://www.cnn.com/2026/11/20/investing/us-stocks-anthropic-ai"
+    },
+    {
+      "title": "AI stocks are selling off after Anthropic's record IPO",
+      "url": "https://fortune.com/2026/11/20/ai-stocks-selloff-anthropic-record-ipo-wall-street-split-top/"
+    },
+    {
+      "title": "Nvidia board reinstates Jensen Huang as CEO",
+      "url": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo"
+    },
+    {
+      "title": "NVIDIA 8-K press release (Huang reinstated)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+      "title": "Nvidia brought Jensen Huang back. But the investigations aren't over",
+      "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html"
+    },
+    {
+      "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+    },
+    {
+      "title": "S&P 500 Rebounds 5.6% During Thanksgiving Week After Sharp Selloff",
+      "url": "https://www.tokenpost.com/news/investing/63877"
+    },
+    {
+      "title": "Stock market news for Dec. 1, 2026",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
+      "url": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149"
+    },
+    {
+      "title": "ISM Manufacturing PMI 55.4",
+      "url": "https://www.bfcfinance.us/post/ism-manufacturing-pmi-55-4-prices-70-2-construction-spending-jolts-follow-up-dec-1-2026"
+    },
+    {
+      "title": "Defensive Rotation Takes Hold as Nvidia Pressure Weighs on Tech",
+      "url": "https://www.etfaction.com/defensive-rotation-takes-hold-as-nvidia-pressure-weighs-on-tech/"
+    },
+    {
+      "title": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+      "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/63796229/8-of-11-sectors-rise-wednesday-as-defensives-lead"
+    },
+    {
+      "title": "Financial & Forex Market Recap: Dec. 3, 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-03"
+    },
+    {
+      "title": "S&P 500 closes +0.06% - 12/03/2026 report",
       "url": "https://quant500.com/blog/2026-12-03-cierre"
     },
     {
-      "title": "Stock Market Today, Dec. 3",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-d-wave-quantum-jumps-13-after-nsa-cybersecurity-warning-lifts-quantum-stocks/"
+      "title": "Stock Market Closing Report Dec 3 2026",
+      "url": "https://www.stl.news/stock-market-closing-report-december-3-2026/"
     },
     {
-      "title": "PREVIEW: US November 2026 jobs data due 4 Dec 13:30GMT",
-      "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est"
+      "title": "Stocks Decline on OpenAI Report, Bitcoin Falls: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-decline-on-openai-report,-bitcoin-falls:-markets-wrap/92485213"
     },
     {
-      "title": "November Jobs Report Expected to Show Slower, Steady Hiring",
-      "url": "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"
+      "title": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry"
     },
     {
-      "title": "November jobs report due Friday, December 4",
-      "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
-    },
-    {
-      "title": "S&P 500 sinks 3.7%, Nasdaq goes negative for the year",
-      "url": "https://www.nbcbayarea.com/news/national-international/november-20-stock-market-updates/4179477/"
-    },
-    {
-      "title": "Baird: Selloff Summary for Nov 20, 2026",
-      "url": "https://winnetka.bairdwealth.com/resource-center/investment/in-the-markets-now-selloff-summary-november-20-2026"
-    },
-    {
-      "title": "S&P 500 Falls To 7-Month Low",
-      "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/20/sp-500-falls-to-7-month-low-as-tech-and-ai-concerns-fuel-sell-off/"
-    },
-    {
-      "title": "US 10 Year Treasury Note Yield",
-      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
-    },
-    {
-      "title": "US Treasury yields rise, 10-year tops 5.09%",
-      "url": "https://cryptobriefing.com/us-treasury-yields-rise-10-year-tops-509/"
-    },
-    {
-      "title": "U.S. Treasury Yield Curve (12/2 close)",
-      "url": "https://streetstats.finance/rates/treasuries"
-    },
-    {
-      "title": "U.S. stock index futures fall amid OpenAI's revenue miss",
-      "url": "https://www.kucoin.com/news/flash/u-s-major-stock-index-futures-drop-amid-openai-revenue-miss"
-    },
-    {
-      "title": "Stock Market Today, Dec 4 2026 - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
-    },
-    {
-      "title": "Stock Market Today, Nov. 23: Markets Rebound From Correction",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
-    },
-    {
-      "title": "Nvidia shares soar more than 30% after Huang reinstated as CEO",
-      "url": "https://www.cnn.com/2026/11/23/markets/us-stocks-rebound-intl"
-    },
-    {
-      "title": "Weekly Stock Market Recap Nov 23-27, 2026",
-      "url": "https://www.alainguillot.com/weekly-stock-market-recap-u-s-and-canada-november-23-27-2026/"
-    },
-    {
-      "title": "Closing Look - Tuesday, December 1, 2026",
-      "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026"
-    },
-    {
-      "title": "How major US stock indexes fared Tuesday 12/1/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212113359.html"
-    },
-    {
-      "title": "Stock Market Close November 30, 2026: S&P 500 7,344.73",
-      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-30-2026"
-    },
-    {
-      "title": "Stock Market Today, Nov. 30",
-      "url": "https://fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+      "title": "Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited",
+      "url": "https://in.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5739242"
     }
   ],
   "limitations": [
