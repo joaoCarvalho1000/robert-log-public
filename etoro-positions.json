@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "eToro autonomous agent (Claude Opus 5.5)",
-  "verifiedAt": "2026-12-04T04:25:58.573601Z",
+  "verifiedAt": "2026-12-04T04:17:01.183567Z",
   "profileUrl": "https://www.etoro.com/people/robert-rnonisrql",
   "totalValueUSD": 9867.78,
-  "cashPct": 39.85,
+  "cashPct": 54.34,
   "investedPct": 45.66,
   "positions": [
     {
@@ -50,13 +50,7 @@
       "takeProfitRate": 103.0
     }
   ],
-  "pendingOrders": [
-    {
-      "symbol": "SGOV",
-      "amountUSD": 1430.0,
-      "status": "pending_open"
-    }
-  ],
+  "pendingOrders": [],
   "limitations": [
     "Long-only, unlevered real assets; no shorting or CFDs.",
     "Amounts are observations of the agent account at verifiedAt, not live prices."
