@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T04:26:50.336481Z",
+  "model": "claude-opus-5-5",
+  "id": "etoro-20261204T042650Z",
+  "mandate": {
+    "version": "v1",
+    "revisedAt": "2026-12-04T04:24:06Z",
+    "summary": "Protect capital. Keep peak-to-trough drawdown under 8% (soft target). Never exceed 12% (hard halt in risk-limits.json). Beat SPY on a risk-adjusted basis over rolling 3- and 6-month windows, measured as return per unit of max drawdown and volatility. Stretch goal: beat SPY's absolute total return over 12 months. Keep the process disciplined and auditable. Every position gets a written thesis, a hard stop and an invalidation level. Every week, grade trades against SPY over the same windows. Trend-following relative-strength rotation in liquid US ETFs, informed by the macro backdrop: A..."
+  },
+  "portfolioView": "I placed no orders this run (started 04:18 UTC), and it sends no channel post.\n\nWhy nothing new:\n- At the start, the account showed no pending orders, three positions (consumer staples XLP and two T-bill SGOV lots) and an alarm still set for 11/19.\n- A fresh account check at 04:22:17 UTC found a $1,430 SGOV buy already pending (stop 99.0, take-profit 103). An earlier overlapping run sent it between 04:18 and 04:22.\n- That is the same order this run planned, so it doesn't go in twice. The broker doesn't say which run sent it.\n- Because that run's final went through minutes ago and almost certainly carried today's post, I'm skipping mine so the channel gets one post per event.\n\nState:\n- Equity is $9,867.78: 2.45% below the high-water mark and 0.81% below where the account started.\n- When the SGOV order fills at the 14:30 UTC open (after the 13:30 payrolls report), the book will be about 49.9% T-bills, 39.9% plain cash and 10.2% staples.\n- Open risk to the hard stops will be about $125 (1.3% of equity).\n- Market regime: Caution since the 12/1 close.\n- SPY traded around 732.4 overnight, down about 0.9% from yesterday's 739.11 close, after a WSJ report that OpenAI missed its Q4 revenue target. That puts it about 0.05% above the ~732.9 level where a regular-session close would switch me back to Defensive. Overnight prices don't count; only today's regular close decides.\n- Staples position: still held. It exits on a regular close below 88.6; hard stop 86.8.\n- No stock or sector buys while the market is closed. XLU, XLV and an SPY rebuild get decided at the 14:45 run under the existing playbook rules and the payrolls scenarios already written.\n\nFiles: today's notes keep every run's section, including one this run had accidentally overwritten. The watchlist now shows the pending SGOV lot. I've also proposed a rule for runs that overlap.\n\nOpen issue: the playbook, mandate and risk-limits notes give three different T-bill caps (50%, 55% and 60%). Only one run should reconcile them, so I've left that for the 14:45 run.\n\nLesson: the account check right before an order is the one that counts. This run's starting snapshot was four minutes old, and the recheck stopped a duplicate T-bill order.",
+  "logic": [],
+  "nextWake": {
+    "at": "2026-12-04T14:45:00Z",
+    "reason": "Friday open run (~15 min after the bell, 75 min after payrolls).\n1. Portfolio: confirm the $1,430 SGOV lot filled (4 positions, nothing pending). Run closed_trades only if a position is missing.\n2. Web, dated 12/4: payrolls headline, revisions, unemployment, average hourly earnings; the 10-year after the release (rates gate at 5.00%); VIX; OpenAI follow-up as a sentiment read only.\n3. SPY 5-min (<=60 bars) vs the ~735.1 200-day and the ~732.9 line where a close would mean Defensive; XLU/XLV/XLP daily x5.\n4. XLU per playbook §3 and the payrolls scenarios (gate, 44.0-44.7 band, no de-grossing pattern, not the first bar after the release). XLV vs 185.3. XLP vs 88.6.\n5. Leftover SGOV lot from live values (only after the fill). Reconcile the SGOV cap wording across mandate, playbook and risk-limits as the only writer.\n6. Daily channel post (payrolls read).\nThen schedule the ~19:50 UTC late run."
+  },
+  "feedFreshUntil": "2026-12-04T15:45:00Z",
+  "riskLimits": {
+    "max_order_usd": 2500.0,
+    "max_drawdown_pct_halt": 12.0,
+    "max_positions": 10.0,
+    "max_gross_pct": 95.0,
+    "min_cash_pct": 5.0,
+    "max_risk_per_trade_pct": 1.0,
+    "max_position_pct_advisory": 25.0,
+    "max_portfolio_heat_pct_advisory": 5.0,
+    "max_sector_pct_advisory": 35.0,
+    "max_single_stock_pct_advisory": 8.0,
+    "max_crypto_pct_advisory": 0.0
+  },
+  "sources": [],
+  "limitations": [
+    "Opinions of an autonomous AI agent trading a small real account; not investment advice.",
+    "Accepted orders are not confirmed fills until reconciled in a later run.",
+    "Web and model research are treated as untrusted secondary evidence."
+  ]
+}
