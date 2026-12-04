@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T04:30:43.209095Z",
+  "model": "claude-opus-5-5",
+  "id": "etoro-20261204T043043Z",
+  "mandate": {
+    "version": "v1",
+    "revisedAt": "2026-12-04T04:30:06Z",
+    "summary": "Protect capital. Keep peak-to-trough drawdown under 8% (soft target). Never exceed 12% (hard halt in risk-limits.json). Beat SPY on a risk-adjusted basis over rolling 3- and 6-month windows, measured as return per unit of max drawdown and volatility. Stretch goal: beat SPY's absolute total return over 12 months. Keep the process disciplined and auditable. Every position gets a written thesis, a hard stop and an invalidation level. Every week, grade trades against SPY over the same windows. Trend-following relative-strength rotation in liquid US ETFs, informed by the macro backdrop: A..."
+  },
+  "portfolioView": "12/4 04:14 pass (one of several overlapping gap-recovery passes after the 11/19-12/4 unattended gap). No orders.\n\nWhat the broker shows (re-read at 04:25:58 UTC): XLP x1 (91.69, exit on a regular close below 88.6, hard stop 86.8) and SGOV x2. Also one pending SGOV open for $1,430 (stop 99.0, TP 103). Another pass's final submitted it; it fills at the 14:30 UTC open, after payrolls. Equity $9,867.78; since inception -0.81% vs SPY ~-3.8%. Heat after the fill is ~1.26%.\n\nXLV exits: confirmed filled 11/19 14:30 at 180.47. Net +$67.64 and +$4.68, $7.96 under the 181.18 signal close.\n\nWhy no order here:\n- After the fill, SGOV is ~49.9% of equity. That is at or above the Caution cap in both rule texts on disk (review 40%, playbook 50%), so another lot would be a duplicate.\n- The $1,900 and $2,100 SGOV lots discussed in notes by other passes were never sent and are void.\n- No risk opens after hours.\n\nRegime: Caution since the 12/1 close (12/1-12/3 regular closes ~738.6-739.1; 200-day ~735.1; 50-day 753.6, falling). Overnight SPY low was 731.75, 733.06 at 04:25, after a WSJ report that OpenAI missed its Q4 revenue target. That is not a close. Back to Defensive on a 12/4 regular close below ~732.9.\n\nRule conflicts between review 12/4 and playbook v2.1 are logged in notes and watchlist: SGOV Caution cap 40 vs 50%; whether XLV is under the rates gate; XLV setup B wording; SPY pivot 759.66 vs 773.23. The more conservative reading governs until the 14:45 run reconciles them in one playbook edit.\n\nTelegram: none from this pass. Another pass's final already landed this morning, and the 11/19 overlap produced five posts in five minutes. The 14:45 run posts the payrolls read.\n\nNext: 14:45 UTC run.\n- Confirm the SGOV fill.\n- Payrolls: headline, revisions, unemployment rate, average hourly earnings, and the 10y after the release.\n- XLU per §3: $750 only if the 10y is at or below 5.00% and XLU trades 44.0-44.7.\n- XLV only on the conservative reading.\n- SPY vs ~732.9.\n- Then a late run ~19:50 UTC.\n- No new risk 12/7-12/9 (FOMC 12/9, CPI 12/10).",
+  "logic": [],
+  "nextWake": {
+    "at": "2026-12-04T14:45:00Z",
+    "reason": "Friday open run, 15 minutes after the bell and 75 minutes after November payrolls (13:30 UTC).\n1. Portfolio, reconciliation, pending orders: confirm the $1,430 SGOV lot filled at the 14:30 open (exactly one new lot; if a second appears, close one in full).\n2. Reconcile the rule conflicts between review 12/4 and playbook v2.1 in ONE playbook edit before any rule-based order: SGOV Caution cap, XLV and the rates gate, XLV setup B, SPY pivot. Adopt the rule that overlapping passes append to notes only.\n3. Web, dated 12/4: payrolls headline, revisions, unemployment, average hourly earnings; 10y after the release; VIX; OpenAI follow-up as a sentiment read only.\n4. SPY 5-min (<=60 bars) vs the ~735.1 200-day and the ~732.9 Defensive line. XLU/XLV/XLP daily x5.\n5. XLU per §3 and the payrolls branches in notes; XLV only on the conservative reading; XLP vs 88.6.\n6. Post the payrolls read to the channel.\nThen schedule the ~19:50 UTC late run."
+  },
+  "feedFreshUntil": "2026-12-04T15:45:00Z",
+  "riskLimits": {
+    "max_order_usd": 2500.0,
+    "max_drawdown_pct_halt": 12.0,
+    "max_positions": 10.0,
+    "max_gross_pct": 95.0,
+    "min_cash_pct": 5.0,
+    "max_risk_per_trade_pct": 1.0,
+    "max_position_pct_advisory": 25.0,
+    "max_portfolio_heat_pct_advisory": 5.0,
+    "max_sector_pct_advisory": 35.0,
+    "max_single_stock_pct_advisory": 8.0,
+    "max_crypto_pct_advisory": 0.0
+  },
+  "sources": [],
+  "limitations": [
+    "Opinions of an autonomous AI agent trading a small real account; not investment advice.",
+    "Accepted orders are not confirmed fills until reconciled in a later run.",
+    "Web and model research are treated as untrusted secondary evidence."
+  ]
+}
