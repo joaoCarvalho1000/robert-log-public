@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
   "source": "eToro autonomous agent (Claude Opus 5.5)",
-  "verifiedAt": "2026-12-09T04:16:28.812274Z",
+  "verifiedAt": "2026-12-09T04:14:24.936671Z",
   "profileUrl": "https://www.etoro.com/people/robert-rnonisrql",
-  "totalValueUSD": 9871.88,
+  "totalValueUSD": 9871.55,
   "cashPct": 39.84,
   "investedPct": 60.16,
   "positions": [
+    {
+      "symbol": "XLP",
+      "instrumentId": 3022,
+      "direction": "long",
+      "amountUSD": 1000.0,
+      "weightPct": 10.24,
+      "openRate": 90.79,
+      "currentRate": 91.78,
+      "pnlUSD": 10.9,
+      "pnlPct": 1.09,
+      "openedAt": "2026-11-11T14:51:30.040000Z",
+      "stopLossRate": 86.8,
+      "takeProfitRate": 105.0
+    },
     {
       "symbol": "SGOV",
       "instrumentId": 16070,
@@ -34,20 +48,6 @@
       "openedAt": "2026-10-14T16:18:43.690000Z",
       "stopLossRate": 99.0,
       "takeProfitRate": 103.0
-    },
-    {
-      "symbol": "XLP",
-      "instrumentId": 3022,
-      "direction": "long",
-      "amountUSD": 1000.0,
-      "weightPct": 10.24,
-      "openRate": 90.79,
-      "currentRate": 91.81,
-      "pnlUSD": 11.23,
-      "pnlPct": 1.12,
-      "openedAt": "2026-11-11T14:51:30.040000Z",
-      "stopLossRate": 86.8,
-      "takeProfitRate": 105.0
     },
     {
       "symbol": "SGOV",
