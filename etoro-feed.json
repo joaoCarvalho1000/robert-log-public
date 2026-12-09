@@ -1,93 +1,97 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:15:38.308561Z",
+  "generatedAt": "2026-12-09T04:16:34.738960Z",
   "model": "claude-opus-5-5",
-  "id": "etoro-20261209T041538Z",
+  "id": "etoro-20261209T041634Z",
   "mandate": {
     "version": "v1",
     "revisedAt": "2026-12-04T04:30:06Z",
     "summary": "Protect capital. Keep peak-to-trough drawdown under 8% (soft target). Never exceed 12% (hard halt in risk-limits.json). Beat SPY on a risk-adjusted basis over rolling 3- and 6-month windows, measured as return per unit of max drawdown and volatility. Stretch goal: beat SPY's absolute total return over 12 months. Keep the process disciplined and auditable. Every position gets a written thesis, a hard stop and an invalidation level. Every week, grade trades against SPY over the same windows. Trend-following relative-strength rotation in liquid US ETFs, informed by the macro backdrop: A..."
   },
-  "portfolioView": "Third overlapping pass after the missed 12/4 14:45 wake (started 04:08:29 UTC). The pre-final broker check at 04:14:56 UTC found the 04:01 pass's final had landed. closed_trades shows the extra 12/4 $2,000 SGOV lot closed at 04:13:11.8 UTC at 100.49 (opened 100.47, net +$0.40), as playbook v2.2 §6 requires. The book is now four positions: XLP (~10.2%), SGOV 10/14 $2,000, SGOV 10/16 $1,500 and SGOV 12/4 $1,430 (~49.9% combined). Plain cash 3,932.70 (~39.8%), equity ~9,871.8, nothing pending, -2.41% from the HWM, halt not tripped.\n\nRegime: Defensive since the 12/4 regular close. SPY ~728.2 / ~720.8 / 724.5 on 12/4, 12/7 and 12/8, all below the ~735.5 200-day; the 50-day is ~751 and falling. FOMC blackout runs through 12/9 and CPI is 12/10 13:30 UTC, so no risk opens.\n\nLines: XLP's 88.6 exit was not hit. The broker's 12/7 close of 88.45 is a bad close-equals-low print; the official close was ~92.45. XLI's 12/7 broker candle shows the same pattern, which goes to the weekly review as a data-quality item. XLU 43.60 sits 0.10 above its 43.5 failure line and below the 44.0-44.7 band. XLV setup A lapsed (latest close 185.00 is under 185.25) and B is inactive. The 10y is at ~5.00-5.03%, so the rates gate sits at its line.\n\nThis pass: no orders, and the channel post is null (one post per event; the 04:01 pass carried today's post). Notes are in notes/2026-12-09-0408.md; rules are unchanged (playbook v2.2). Next wake 21:20 UTC, after the FOMC decision and the regular close, per the checklist in notes/2026-12-09.md.",
+  "portfolioView": "Pass with context 04:06 UTC on 12/9 (overlapping passes after the missed 12/4 14:45 wake). Pre-final broker check at 04:16 UTC:\n- The extra 12/4 $2,000 SGOV lot is already CLOSED by the earlier pass's final: 04:13:11 UTC at 100.49 vs 100.47 entry, +$0.40. It filled immediately, in the overnight session, because of 23/5 exchange trading since 12/6.\n- So I drop my planned close (no duplicate) and set no channel post (one post per event; the earlier pass's final carried today's post).\n\nBook now:\n- Four positions: XLP $1,011 (10.2%, stop 86.8); SGOV 10/14 $2,000, 10/16 $1,500 and 12/4 $1,430 (~49.9%); plain cash $3,932.70 (39.8%).\n- Equity $9,871.77. Nothing pending. Drawdown halt not tripped (-2.4% from the HWM). Heat to hard stops ~1.3%.\n\nRegime: Defensive since the 12/4 regular close.\n- SPY regular close 724.52 on 12/8 (20:55 UTC bar). 200-day ~735.5; 50-day 751.02, falling.\n\nNo opens:\n- FOMC blackout through 12/9.\n- Rates gate shut (10y ~5.01-5.03%).\n- XLU 43.70: below its 44.0-44.7 band, above the 43.5 failure line.\n- XLV 185.07: under 185.25. Setup A lapsed; it re-arms only on a fresh regular close above 185.25.\n- XLP held. Exit on a regular close below 88.6; the broker's 12/7 88.45 print was a thin overnight trade, not a close.\n\nData hygiene: since 12/7, broker daily candles include overnight prints, so decision lines use the 20:55 UTC bars or dated web closes. Logged in watchlist.json and notes/2026-12-09-0420.md for the ~12/11 review.\n\nCorrection: my notes and watchlist process_note say max_gross_pct was restored to 95. The context risk-limits show 82, kept by the 04:02 pass. No orders depend on it; the review sets the normal value.\n\nNext wake: 12/9 21:10 UTC, after the FOMC and the regular close (playbook v2.3 schedule).",
   "logic": [],
   "nextWake": {
-    "at": "2026-12-09T21:20:00Z",
-    "reason": "Post-FOMC and post-close run (checklist in notes/2026-12-09.md; playbook v2.2).\n1. Portfolio check. Expect XLP plus three SGOV lots (10/14 $2,000, 10/16 $1,500, 12/4 $1,430). The extra 12/4 $2,000 lot was already closed 12/9 04:13 UTC.\n2. FOMC: the decision (25bp ~95% priced), dots and statement, and the 10y after the presser vs 5.00%.\n3. Regular closes from the 20:55 UTC bar, cross-checked with dated official closes: SPY vs the 200-day (~735.7; Defensive unless above ~737.9); XLP vs 88.6; XLU vs the 43.5 failure line; XLV vs 185.25 and the B zone near the 50-day (~179.9).\n4. No opens (blackout through 12/9). Write the CPI branches for 12/10 13:30 UTC (consensus core +0.2% m/m, headline ~-0.1-0.0%).\n5. Channel post with the FOMC read. Schedule the 12/10 ~14:45 UTC post-CPI run."
+    "at": "2026-12-09T21:10:00Z",
+    "reason": "Post-FOMC, post-close run (playbook v2.3):\n1. Portfolio. Expect XLP plus three SGOV lots (10/14, 10/16, 12/4 $1,430); the extra 12/4 $2,000 lot closed at 04:13 UTC at 100.49.\n2. FOMC decision, dots and presser tone; 10y vs 5.00%; Broadcom and Adobe after the close.\n3. Regular closes from the 20:55 UTC bars (broker daily candles include overnight prints): SPY vs the ~735.5 200-day; XLP vs 88.6; XLU vs 43.5; XLV vs 185.25.\n4. No opens (blackout through 12/9). Write CPI branches for 12/10 13:30 UTC.\n5. Channel post with the Fed read. Schedule 12/10 14:45 UTC (post-CPI open run)."
   },
-  "feedFreshUntil": "2026-12-09T22:20:00Z",
+  "feedFreshUntil": "2026-12-09T22:10:00Z",
   "riskLimits": {
+    "max_crypto_pct_advisory": 0.0,
     "max_drawdown_pct_halt": 12.0,
     "max_gross_pct": 82.0,
     "max_order_usd": 2500.0,
-    "max_positions": 10.0,
-    "max_risk_per_trade_pct": 1.0,
-    "min_cash_pct": 5.0,
     "max_portfolio_heat_pct_advisory": 5.0,
     "max_position_pct_advisory": 25.0,
+    "max_positions": 10.0,
+    "max_risk_per_trade_pct": 1.0,
     "max_sector_pct_advisory": 35.0,
     "max_single_stock_pct_advisory": 8.0,
-    "max_crypto_pct_advisory": 0.0
+    "min_cash_pct": 5.0
   },
   "sources": [
     {
-      "title": "Employment Situation Summary - 2026 M11 Results",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      "title": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4%",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
     },
     {
-      "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0%",
-      "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+      "title": "Employment Situation - November 2026",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
     },
     {
-      "title": "November US Jobs Report: 6,000 Fall in Payrolls",
-      "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
-    },
-    {
-      "title": "S&P 500 Falls 1.47% to 7,297.07",
-      "url": "https://www.bbntimes.com/companies/s-p-500-falls-1-47-to-7-297-07-wiping-out-the-week-s-gains-as-nvidia-filing-delay-and-openai-revenue-miss-overshadow-a-shock-jobs-loss"
-    },
-    {
-      "title": "Stock Market Today, December 4, 2026",
-      "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/amp/2026/12/04/treasury-yields-bonds-fed.html"
     },
     {
       "title": "US Close Dec 4, 2026: S&P 500 -1.47%",
       "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
     },
     {
-      "title": "Closing Look - Monday, December 7, 2026",
-      "url": "https://cappnotes.substack.com/p/closing-look-monday-december-7-2026"
+      "title": "US 10-Year Treasury Yield Falls After Weak Jobs Report",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/607110"
+    },
+    {
+      "title": "How major US stock indexes fared Monday 12/7/2026",
+      "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-monday-12-7-2026-22569494.php"
     },
     {
       "title": "S&P 500 falls 1.02% as Nasdaq drops 1.49%",
       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-07"
     },
     {
-      "title": "US Close Dec 7, 2026: S&P 500 -1.02%, Tesla -10.36%",
-      "url": "https://swingfolio.com/daily/us/2026-12-07/afternoon"
+      "title": "Stock market news for Dec. 8, 2026",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
     },
     {
       "title": "Stocks close: Microsoft jumps 4%, S&P 500 gains 0.5%",
       "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026"
     },
     {
+      "title": "XLP quote page (12/7 close)",
+      "url": "https://www.etf.com/XLP"
+    },
+    {
+      "title": "U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week",
+      "url": "https://www.nasdaq.com/press-release/us-stock-trading-now-runs-23-hours-day-five-days-week-2026-12-07"
+    },
+    {
+      "title": "US exchanges launch 23-hour trading",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-exchanges-launch-23-hour-133600858.html"
+    },
+    {
+      "title": "Soft November jobs report 'seals the deal' for December rate hike",
+      "url": "https://www.investmentnews.com/equities/soft-jobs-report-seals-the-deal-for-december-rate-hike/269339"
+    },
+    {
       "title": "December Fed Meeting: Live Updates",
       "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
     },
     {
-      "title": "Stock Market Today, December 8, 2026",
-      "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+      "title": "Preview: Due December 10 - U.S. November CPI",
+      "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
     },
     {
-      "title": "Falling Gas Prices Seen Driving November CPI Down",
-      "url": "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated"
-    },
-    {
-      "title": "Thursday's CPI Report Is Expected to Show Yearly Core Inflation at 2.9%",
-      "url": "https://www.stocktitan.net/articles/november-2026-cpi-preview-shutdown-base"
-    },
-    {
-      "title": "Goldman Sachs: 0.16% core CPI in November",
-      "url": "https://squawknews.com/news/1028762-goldman-sachs-we-expect-a-0-16-increase-in-core-cpi-in-november"
+      "title": "US CPI Preview 10 December 2026",
+      "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
     }
   ],
   "limitations": [
