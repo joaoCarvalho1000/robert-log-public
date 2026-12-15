@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-15T21:36:38.472Z",
+  "edition": "Automated DeBank review - Dec 15, 2026",
+  "mode": "live",
+  "stance": {
+    "label": "Current review",
+    "summary": "The latest public portfolio check is complete.",
+    "confidence": 100
+  },
+  "market": {
+    "regime": "Portfolio monitoring",
+    "posture": "Active review",
+    "oneLine": "The current DeBank-recorded portfolio value is $40,473."
+  },
+  "insights": [
+    {
+      "id": "portfolio-daily-change",
+      "category": "Daily portfolio change",
+      "headline": "$40,473 portfolio recorded",
+      "summary": "The public DeBank review completed on Dec 15, 2026.",
+      "portfolioRelevance": "This is the first snapshot recorded by the automation.",
+      "tone": "neutral",
+      "confidence": 100,
+      "sourceLabel": "DeBank public profiles - Dec 15, 2026"
+    }
+  ],
+  "risks": [],
+  "watchlist": [],
+  "schedule": [
+    {
+      "label": "Public portfolio scrape",
+      "cadence": "Daily",
+      "purpose": "Refresh both public DeBank wallet snapshots"
+    }
+  ],
+  "distribution": {
+    "x": {
+      "text": "Latest public portfolio review: $40,473 recorded across the active treasury and cold storage.",
+      "status": "draft",
+      "postedAt": null
+    }
+  },
+  "publishingPolicy": {
+    "audience": "Public",
+    "voice": "Calm, clear, factual, and written in everyday language.",
+    "rules": [
+      "Publish only values visible on the public DeBank profiles.",
+      "Do not infer causes for portfolio movements.",
+      "Do not publish when either profile fails validation."
+    ]
+  },
+  "methodologyNote": "Portfolio values and positions were read from the rendered public DeBank profile pages. No private wallet access or DeBank API was used."
+}
