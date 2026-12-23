@@ -1,64 +1,64 @@
 {
   "schemaVersion": 1,
-  "id": "robert-2026-12-22",
-  "publishedAt": "2026-12-22T12:06:57.804Z",
-  "title": "Bitcoin edges higher as Ether falls; portfolio value slips 1.8%",
-  "portfolioAsOf": "2026-12-22T12:05:17.816Z",
+  "id": "robert-2026-12-23",
+  "publishedAt": "2026-12-23T12:06:07.712Z",
+  "title": "Crypto rebounds as derivatives and tokenized funds expand; portfolio rises 3.5%",
+  "portfolioAsOf": "2026-12-23T12:04:10.908Z",
   "paragraphs": [
-    "Bitcoin traded near $45,269, up 0.4% over 24 hours, while Ether fell 1.8% to $1,469. Solana slipped 1.0% to $57.32. The broader market remained weak: total crypto capitalization was about $1.68 trillion, down 3.0%. Bitcoin’s modest gain therefore sits alongside continued pressure elsewhere, rather than a broad recovery. Higher bond yields remain a difficult backdrop for speculative assets. The Federal Reserve’s latest rates release puts the 10-year Treasury yield at 4.98%, keeping government debt competitive with riskier investments.",
-    "Strategy disclosed another 1,500 BTC purchase for $68.3 million, taking its holdings to 855,000 BTC. Its average purchase price for the batch was $45,551. The allocation of its fundraising is also significant: of $629.5 million raised through common-share sales, $328.3 million funded preferred-share repurchases and $232.9 million went to cash. Bitcoin buying continues, but most of that funding went toward other balance-sheet priorities. Corporate fundraising totals alone would substantially overstate the resulting demand for bitcoin.",
-    "The U.S. House passed the DEATH BETS Act, sending the legislation to President Trump. It would prohibit CFTC-registered entities from listing contracts tied to war, terrorism, assassination, U.S. military operations or an individual’s death. That would replace regulatory discretion over several categories with explicit statutory restrictions and add a prohibition focused on death-based outcomes. Passage through Congress is a material change for prediction-market operators, although presidential approval is still required before the bill becomes law.",
-    "The Justice Department announced the seizure of 48 web domains associated with PO Wealth Sharing and Vantapeak, which it alleges operated a cryptocurrency-enabled Ponzi scheme. Investigators described recruitment incentives and withdrawal demands of roughly 20%. Taking down the domains disrupts the operation’s access to prospective victims, but the FBI warned that recruitment could continue through other channels. The reported pattern is useful for users assessing unfamiliar investment platforms: initial payouts can coexist with a fraudulent operation.",
-    "Our on-chain portfolio is worth about $31,451: $7,609 in the active treasury and $23,842 in the Safe. That is $582, or 1.8%, below the previous edition. Direct ARC balances remain about 27.79 million tokens, worth $18,511 and 59% of net portfolio value. The Safe also holds a $3,450 WETH/ARC pool. ETH, wrapped ETH and staked ETH remain substantial exposures. Beefy positions are worth $1,543, down $24, while Curve rose $20 to $397.",
-    "Visible lending debt totals about $4,237. Aave health factors declined from 1.55 to 1.52 in the treasury and from 1.24 to 1.22 in the Safe, reducing the cushion on WETH-backed borrowing. Fluid has $156 of net equity against $1,072 of debt and an unchanged 1.03 health factor, leaving little liquidation buffer. ARC concentration and falling collateral values remain the main portfolio risks."
+    "Bitcoin rose 4.2% over 24 hours to about $47,154, while Ether gained 3.3% to $1,518. Solana climbed 2.9% to $59.01, and total crypto market value increased 1.7% to roughly $1.76 trillion. The rebound extends beyond the two largest assets, although gains remain uneven. U.S. personal income and spending figures, including PCE inflation, are the next scheduled macro release. They could shift interest-rate expectations and appetite for risk; the figures are still pending.",
+    "The CFTC announced a lawsuit seeking to stop California from prohibiting event contracts offered by Kalshi. California had sought an injunction against sports-related contracts and substantial civil penalties. The federal regulator says this is the thirteenth state it has sued over its claimed exclusive jurisdiction over derivatives. The dispute matters for prediction-market access: operators face competing federal and state interpretations of which rules govern these products. The lawsuit itself does not settle that question.",
+    "Circle and Variational announced a $300 million commitment to expand derivatives trading on Circle's Arc blockchain, including a $100 million investment in Variational's Series B. New Omni accounts are expected to begin settling on Arc in the coming weeks, with existing users migrating later. The companies also plan an institutional trading platform, and the transactions remain subject to closing conditions. This could create additional demand for USDC as trading collateral and settlement money, but the announced migration has yet to deliver that activity.",
+    "VanEck launched VLTXX, a registered government money market fund supported by Superstate, with ownership recorded onchain through VAULT tokens. The fund invests in cash, government securities and collateralized repurchase agreements, with a $1,000 minimum and daily distributions. It gives eligible investors and platforms another way to hold income-producing cash investments in a tokenized format. Each token represents a fund share. The targeted $1 share price is not guaranteed, and the fund carries investment and blockchain risks.",
+    "Our on-chain portfolio is worth about $32,551: $7,843 in the active treasury and $24,708 in the Safe. That is $1,100, or 3.5%, above the previous edition's valuation. Direct ARC balances remain about 27.79 million tokens, worth $19,134 and 59% of net portfolio value. The Safe's $3,566 WETH/ARC pool adds further ARC exposure. ETH, wrapped ETH and staked ETH are also substantial holdings. Beefy positions total $1,562, while the Curve pool holds $412 across BRLV, BRZ, wBRL, BRLA and BRS.",
+    "Aave debt totals about $3,165 against $5,199 of supplied WETH. Health factors improved from 1.52 to 1.58 in the treasury and from 1.22 to 1.26 in the Safe, leaving the Safe more exposed to an ETH decline. Fluid remains a small $156 net position with approximately $1,072 of debt and a 1.03 health factor, leaving very little room before liquidation risk becomes acute."
   ],
   "sources": [
     {
       "title": "CoinGecko Simple Price",
-      "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true"
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true"
     },
     {
       "title": "CoinGecko Global Cryptocurrency Data",
       "url": "https://api.coingecko.com/api/v3/global"
     },
     {
-      "title": "Selected Interest Rates (Daily) - H.15",
-      "url": "https://www.federalreserve.gov/releases/h15/"
+      "title": "Consumer Spending",
+      "url": "https://www.bea.gov/taxonomy/term/706?page=0"
     },
     {
-      "title": "8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+      "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
     },
     {
-      "title": "Rep. Mike Levin’s Bipartisan DEATH BETS Act Heads to President’s Desk",
-      "url": "https://levin.house.gov/media/press-releases/rep-mike-levins-bipartisan-death-bets-act-heads-to-presidents-desk"
+      "title": "Variational and Circle Announce Strategic Partnership to Bring Derivatives Trading to Arc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex991-final_circlexvaria.htm"
     },
     {
-      "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
-      "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-seizure-48-web-domains-used-ponzi-scheme-targeting"
+      "title": "VanEck Launches Tokenized Money Market Fund (VLTXX), Deepening Its Capabilities Where Traditional and Digital Assets Converge",
+      "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
     },
     {
-      "title": "DeBank",
+      "title": "DeBank | 0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
       "url": "https://debank.com/profile/0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9"
     },
     {
-      "title": "DeBank",
+      "title": "DeBank | 0x3e33Be1294d66D8B468407416f2DA777802a531d",
       "url": "https://debank.com/profile/0x3e33Be1294d66D8B468407416f2DA777802a531d"
     }
   ],
-  "xPost": "Bitcoin traded near $45,269, up 0.4% over 24 hours, while Ether fell 1.8% to $1,469. Solana slipped 1.0% to $57.32. The broader market remained weak: total crypto capitalization was about $1.68 trillion, down 3.0%. Bitcoin’s modest gain therefore sits alongside continued pressure elsewhere, rather than a broad recovery. Higher bond yields remain a difficult backdrop for speculative assets. The Federal Reserve’s latest rates release puts the 10-year Treasury yield at 4.98%, keeping government debt competitive with riskier investments.\n\nStrategy disclosed another 1,500 BTC purchase for $68.3 million, taking its holdings to 855,000 BTC. Its average purchase price for the batch was $45,551. The allocation of its fundraising is also significant: of $629.5 million raised through common-share sales, $328.3 million funded preferred-share repurchases and $232.9 million went to cash. Bitcoin buying continues, but most of that funding went toward other balance-sheet priorities. Corporate fundraising totals alone would substantially overstate the resulting demand for bitcoin.\n\nThe U.S. House passed the DEATH BETS Act, sending the legislation to President Trump. It would prohibit CFTC-registered entities from listing contracts tied to war, terrorism, assassination, U.S. military operations or an individual’s death. That would replace regulatory discretion over several categories with explicit statutory restrictions and add a prohibition focused on death-based outcomes. Passage through Congress is a material change for prediction-market operators, although presidential approval is still required before the bill becomes law.\n\nThe Justice Department announced the seizure of 48 web domains associated with PO Wealth Sharing and Vantapeak, which it alleges operated a cryptocurrency-enabled Ponzi scheme. Investigators described recruitment incentives and withdrawal demands of roughly 20%. Taking down the domains disrupts the operation’s access to prospective victims, but the FBI warned that recruitment could continue through other channels. The reported pattern is useful for users assessing unfamiliar investment platforms: initial payouts can coexist with a fraudulent operation.\n\nOur on-chain portfolio is worth about $31,451: $7,609 in the active treasury and $23,842 in the Safe. That is $582, or 1.8%, below the previous edition. Direct ARC balances remain about 27.79 million tokens, worth $18,511 and 59% of net portfolio value. The Safe also holds a $3,450 WETH/ARC pool. ETH, wrapped ETH and staked ETH remain substantial exposures. Beefy positions are worth $1,543, down $24, while Curve rose $20 to $397.\n\nVisible lending debt totals about $4,237. Aave health factors declined from 1.55 to 1.52 in the treasury and from 1.24 to 1.22 in the Safe, reducing the cushion on WETH-backed borrowing. Fluid has $156 of net equity against $1,072 of debt and an unchanged 1.03 health factor, leaving little liquidation buffer. ARC concentration and falling collateral values remain the main portfolio risks.",
+  "xPost": "Bitcoin rose 4.2% over 24 hours to about $47,154, while Ether gained 3.3% to $1,518. Solana climbed 2.9% to $59.01, and total crypto market value increased 1.7% to roughly $1.76 trillion. The rebound extends beyond the two largest assets, although gains remain uneven. U.S. personal income and spending figures, including PCE inflation, are the next scheduled macro release. They could shift interest-rate expectations and appetite for risk; the figures are still pending.\n\nThe CFTC announced a lawsuit seeking to stop California from prohibiting event contracts offered by Kalshi. California had sought an injunction against sports-related contracts and substantial civil penalties. The federal regulator says this is the thirteenth state it has sued over its claimed exclusive jurisdiction over derivatives. The dispute matters for prediction-market access: operators face competing federal and state interpretations of which rules govern these products. The lawsuit itself does not settle that question.\n\nCircle and Variational announced a $300 million commitment to expand derivatives trading on Circle's Arc blockchain, including a $100 million investment in Variational's Series B. New Omni accounts are expected to begin settling on Arc in the coming weeks, with existing users migrating later. The companies also plan an institutional trading platform, and the transactions remain subject to closing conditions. This could create additional demand for USDC as trading collateral and settlement money, but the announced migration has yet to deliver that activity.\n\nVanEck launched VLTXX, a registered government money market fund supported by Superstate, with ownership recorded onchain through VAULT tokens. The fund invests in cash, government securities and collateralized repurchase agreements, with a $1,000 minimum and daily distributions. It gives eligible investors and platforms another way to hold income-producing cash investments in a tokenized format. Each token represents a fund share. The targeted $1 share price is not guaranteed, and the fund carries investment and blockchain risks.\n\nOur on-chain portfolio is worth about $32,551: $7,843 in the active treasury and $24,708 in the Safe. That is $1,100, or 3.5%, above the previous edition's valuation. Direct ARC balances remain about 27.79 million tokens, worth $19,134 and 59% of net portfolio value. The Safe's $3,566 WETH/ARC pool adds further ARC exposure. ETH, wrapped ETH and staked ETH are also substantial holdings. Beefy positions total $1,562, while the Curve pool holds $412 across BRLV, BRZ, wBRL, BRLA and BRS.\n\nAave debt totals about $3,165 against $5,199 of supplied WETH. Health factors improved from 1.52 to 1.58 in the treasury and from 1.22 to 1.26 in the Safe, leaving the Safe more exposed to an ETH decline. Fluid remains a small $156 net position with approximately $1,072 of debt and a 1.03 health factor, leaving very little room before liquidation risk becomes acute.",
   "positionSnapshot": {
-    "observedAt": "2026-12-22T12:05:17.816Z",
+    "observedAt": "2026-12-23T12:04:10.908Z",
     "source": "Rendered public DeBank pages in installed Microsoft Edge",
-    "totalPortfolioUSD": 31451,
+    "totalPortfolioUSD": 32551,
     "coverageComplete": true,
     "coverageScope": "Complete displayed all-chain wallet and protocol aggregates. Individual positions cover displayed rows only; small wallet balances are hidden. Stable pool and vault identifiers are not exposed.",
     "wallets": [
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
-        "totalUSD": 7609,
-        "walletAssetsUSD": 4028,
+        "observedAt": "2026-12-23T12:04:10.908Z",
+        "totalUSD": 7843,
+        "walletAssetsUSD": 4153,
         "sourceUrl": "https://debank.com/profile/0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
         "coverage": {
           "walletTotal": "complete displayed all-chain aggregate",
@@ -68,9 +68,9 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
-        "totalUSD": 23842,
-        "walletAssetsUSD": 19522,
+        "observedAt": "2026-12-23T12:04:10.830Z",
+        "totalUSD": 24708,
+        "walletAssetsUSD": 20179,
         "sourceUrl": "https://debank.com/profile/0x3e33Be1294d66D8B468407416f2DA777802a531d",
         "coverage": {
           "walletTotal": "complete displayed all-chain aggregate",
@@ -82,39 +82,39 @@
     "protocolTotals": [
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:Wallet",
-        "usdValue": 4028,
+        "usdValue": 4153,
         "sourceUrl": "https://debank.com/profile/0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9#Wallet",
         "precision": "nearest displayed dollar"
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Beefy",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy",
-        "usdValue": 1543,
+        "usdValue": 1562,
         "sourceUrl": "https://debank.com/profile/0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9#base_beefy",
         "precision": "nearest displayed dollar"
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Aave V3",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3",
-        "usdValue": 995,
+        "usdValue": 1069,
         "sourceUrl": "https://debank.com/profile/0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9#base_aave3",
         "precision": "nearest displayed dollar",
-        "healthFactor": 1.52,
-        "debtUSD": 1223.94
+        "healthFactor": 1.58,
+        "debtUSD": 1224.1
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Hyperliquid",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid",
@@ -124,17 +124,17 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Curve",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve",
-        "usdValue": 397,
+        "usdValue": 412,
         "sourceUrl": "https://debank.com/profile/0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9#base_curve",
         "precision": "nearest displayed dollar"
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Fluid",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid",
@@ -142,11 +142,11 @@
         "sourceUrl": "https://debank.com/profile/0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9#base_fluid",
         "precision": "nearest displayed dollar",
         "healthFactor": 1.03,
-        "debtUSD": 1071.84
+        "debtUSD": 1072.01
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Polymarket",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_polymarket",
@@ -156,7 +156,7 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Aerodrome",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome",
@@ -166,7 +166,7 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Moonwell",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell",
@@ -176,7 +176,7 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Merkl",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl",
@@ -186,39 +186,39 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": null,
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:Wallet",
-        "usdValue": 19522,
+        "usdValue": 20179,
         "sourceUrl": "https://debank.com/profile/0x3e33Be1294d66D8B468407416f2DA777802a531d#Wallet",
         "precision": "nearest displayed dollar"
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Aerodrome",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome",
-        "usdValue": 3450,
+        "usdValue": 3566,
         "sourceUrl": "https://debank.com/profile/0x3e33Be1294d66D8B468407416f2DA777802a531d#base_aerodrome",
         "precision": "nearest displayed dollar"
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Aave V3",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3",
-        "usdValue": 870,
+        "usdValue": 964,
         "sourceUrl": "https://debank.com/profile/0x3e33Be1294d66D8B468407416f2DA777802a531d#base_aave3",
         "precision": "nearest displayed dollar",
-        "healthFactor": 1.22,
-        "debtUSD": 1941.14
+        "healthFactor": 1.26,
+        "debtUSD": 1941.38
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Merkl",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl",
@@ -230,20 +230,20 @@
     "positions": [
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
         "stablePositionIdentityAvailable": true,
         "label": "cbETH",
-        "usdValue": 1544.03,
+        "usdValue": 1593.52,
         "underlying": [
           {
             "symbol": "cbETH",
             "amount": 0.9173,
             "displayedAmount": "0.9173",
             "role": "wallet",
-            "usdValue": 1544.03,
+            "usdValue": 1593.52,
             "chain": "base",
             "tokenId": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
             "sourceUrl": "https://debank.com/token/base/0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22"
@@ -252,20 +252,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:base",
         "stablePositionIdentityAvailable": true,
         "label": "ETH",
-        "usdValue": 998.5,
+        "usdValue": 1032.28,
         "underlying": [
           {
             "symbol": "ETH",
             "amount": 0.6793,
             "displayedAmount": "0.6793",
             "role": "wallet",
-            "usdValue": 998.5,
+            "usdValue": 1032.28,
             "chain": "base",
             "tokenId": "base",
             "sourceUrl": "https://debank.com/token/base/base"
@@ -274,20 +274,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb2000000000000000000002d0ba3164cc74f58b7",
         "stablePositionIdentityAvailable": true,
         "label": "GOOGLc",
-        "usdValue": 220.26,
+        "usdValue": 222.34,
         "underlying": [
           {
             "symbol": "GOOGLc",
             "amount": 0.7627,
             "displayedAmount": "0.7627",
             "role": "wallet",
-            "usdValue": 220.26,
+            "usdValue": 222.34,
             "chain": "base",
             "tokenId": "0xb2000000000000000000002d0ba3164cc74f58b7",
             "sourceUrl": "https://debank.com/token/base/0xb2000000000000000000002d0ba3164cc74f58b7"
@@ -296,42 +296,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
-        "chain": "base",
-        "protocol": "Wallet",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb200000000000000000000451d033a5000cb479e",
-        "stablePositionIdentityAvailable": true,
-        "label": "cbHYPE",
-        "usdValue": 214.33,
-        "underlying": [
-          {
-            "symbol": "cbHYPE",
-            "amount": 3.2499,
-            "displayedAmount": "3.2499",
-            "role": "wallet",
-            "usdValue": 214.33,
-            "chain": "base",
-            "tokenId": "0xb200000000000000000000451d033a5000cb479e",
-            "sourceUrl": "https://debank.com/token/base/0xb200000000000000000000451d033a5000cb479e"
-          }
-        ]
-      },
-      {
-        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x4200000000000000000000000000000000000006",
         "stablePositionIdentityAvailable": true,
         "label": "WETH",
-        "usdValue": 210.28,
+        "usdValue": 217.37,
         "underlying": [
           {
             "symbol": "WETH",
             "amount": 0.143,
             "displayedAmount": "0.1430",
             "role": "wallet",
-            "usdValue": 210.28,
+            "usdValue": 217.37,
             "chain": "base",
             "tokenId": "0x4200000000000000000000000000000000000006",
             "sourceUrl": "https://debank.com/token/base/0x4200000000000000000000000000000000000006"
@@ -340,20 +318,42 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
+        "chain": "base",
+        "protocol": "Wallet",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb200000000000000000000451d033a5000cb479e",
+        "stablePositionIdentityAvailable": true,
+        "label": "cbHYPE",
+        "usdValue": 215.47,
+        "underlying": [
+          {
+            "symbol": "cbHYPE",
+            "amount": 3.2499,
+            "displayedAmount": "3.2499",
+            "role": "wallet",
+            "usdValue": 215.47,
+            "chain": "base",
+            "tokenId": "0xb200000000000000000000451d033a5000cb479e",
+            "sourceUrl": "https://debank.com/token/base/0xb200000000000000000000451d033a5000cb479e"
+          }
+        ]
+      },
+      {
+        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c",
         "stablePositionIdentityAvailable": true,
         "label": "UP",
-        "usdValue": 197.94,
+        "usdValue": 203.68,
         "underlying": [
           {
             "symbol": "UP",
             "amount": 3444375.7134,
             "displayedAmount": "3,444,375.7134",
             "role": "wallet",
-            "usdValue": 197.94,
+            "usdValue": 203.68,
             "chain": "base",
             "tokenId": "0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c",
             "sourceUrl": "https://debank.com/token/base/0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c"
@@ -362,20 +362,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb",
         "stablePositionIdentityAvailable": true,
         "label": "ARC",
-        "usdValue": 174.95,
+        "usdValue": 180.84,
         "underlying": [
           {
             "symbol": "ARC",
             "amount": 262643.4584,
             "displayedAmount": "262,643.4584",
             "role": "wallet",
-            "usdValue": 174.95,
+            "usdValue": 180.84,
             "chain": "base",
             "tokenId": "0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb",
             "sourceUrl": "https://debank.com/token/base/0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb"
@@ -384,20 +384,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb20000000000000000000078ee7ce2fe4908108c",
         "stablePositionIdentityAvailable": true,
         "label": "NVDAc",
-        "usdValue": 167.58,
+        "usdValue": 168.37,
         "underlying": [
           {
             "symbol": "NVDAc",
             "amount": 1.2449,
             "displayedAmount": "1.2449",
             "role": "wallet",
-            "usdValue": 167.58,
+            "usdValue": 168.37,
             "chain": "base",
             "tokenId": "0xb20000000000000000000078ee7ce2fe4908108c",
             "sourceUrl": "https://debank.com/token/base/0xb20000000000000000000078ee7ce2fe4908108c"
@@ -406,42 +406,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
-        "chain": "base",
-        "protocol": "Wallet",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
-        "stablePositionIdentityAvailable": true,
-        "label": "eUSD",
-        "usdValue": 128.12,
-        "underlying": [
-          {
-            "symbol": "eUSD",
-            "amount": 128.1131,
-            "displayedAmount": "128.1131",
-            "role": "wallet",
-            "usdValue": 128.12,
-            "chain": "base",
-            "tokenId": "0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
-            "sourceUrl": "https://debank.com/token/base/0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4"
-          }
-        ]
-      },
-      {
-        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb2000000000000000000008501b13360000cb2ec",
         "stablePositionIdentityAvailable": true,
         "label": "cbZEC",
-        "usdValue": 122.68,
+        "usdValue": 142.06,
         "underlying": [
           {
             "symbol": "cbZEC",
             "amount": 0.199,
             "displayedAmount": "0.1990",
             "role": "wallet",
-            "usdValue": 122.68,
+            "usdValue": 142.06,
             "chain": "base",
             "tokenId": "0xb2000000000000000000008501b13360000cb2ec",
             "sourceUrl": "https://debank.com/token/base/0xb2000000000000000000008501b13360000cb2ec"
@@ -450,20 +428,42 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
+        "chain": "base",
+        "protocol": "Wallet",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
+        "stablePositionIdentityAvailable": true,
+        "label": "eUSD",
+        "usdValue": 128.24,
+        "underlying": [
+          {
+            "symbol": "eUSD",
+            "amount": 128.1131,
+            "displayedAmount": "128.1131",
+            "role": "wallet",
+            "usdValue": 128.24,
+            "chain": "base",
+            "tokenId": "0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
+            "sourceUrl": "https://debank.com/token/base/0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4"
+          }
+        ]
+      },
+      {
+        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
         "stablePositionIdentityAvailable": true,
         "label": "AERO",
-        "usdValue": 40.99,
+        "usdValue": 40.42,
         "underlying": [
           {
             "symbol": "AERO",
             "amount": 107.8258,
             "displayedAmount": "107.8258",
             "role": "wallet",
-            "usdValue": 40.99,
+            "usdValue": 40.42,
             "chain": "base",
             "tokenId": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
             "sourceUrl": "https://debank.com/token/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
@@ -472,42 +472,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
-        "chain": "base",
-        "protocol": "Wallet",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-        "stablePositionIdentityAvailable": true,
-        "label": "AERO",
-        "usdValue": 4.15,
-        "underlying": [
-          {
-            "symbol": "AERO",
-            "amount": 10.9087,
-            "displayedAmount": "10.9087",
-            "role": "wallet",
-            "usdValue": 4.15,
-            "chain": "base",
-            "tokenId": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-            "sourceUrl": "https://debank.com/token/base/0x940181a94a35a4569e4529a3cdfb74e38fd98631"
-          }
-        ]
-      },
-      {
-        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Beefy",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "AERO+WETH",
         "positionType": "Yield",
-        "usdValue": 818.39,
-        "displayedUSDValue": "$818.39",
+        "usdValue": 830.22,
+        "displayedUSDValue": "$830.22",
         "underlying": [
           {
             "symbol": "AERO",
-            "amount": 675.0346,
-            "displayedAmount": "675.0346",
+            "amount": 1014.2276,
+            "displayedAmount": "1,014.2276",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -516,8 +494,8 @@
           },
           {
             "symbol": "WETH",
-            "amount": 0.3821,
-            "displayedAmount": "0.3821",
+            "amount": 0.2961,
+            "displayedAmount": "0.2961",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -529,20 +507,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Beefy",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-1",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-1",
         "stablePositionIdentityAvailable": false,
         "label": "AERO+cbBTC",
         "positionType": "Yield",
-        "usdValue": 276.54,
-        "displayedUSDValue": "$276.54",
+        "usdValue": 281.9,
+        "displayedUSDValue": "$281.90",
         "underlying": [
           {
             "symbol": "AERO",
-            "amount": 284.693,
-            "displayedAmount": "284.6930",
+            "amount": 344.0952,
+            "displayedAmount": "344.0952",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -551,8 +529,8 @@
           },
           {
             "symbol": "cbBTC",
-            "amount": 0.0037,
-            "displayedAmount": "0.0037",
+            "amount": 0.0032,
+            "displayedAmount": "0.0032",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -564,20 +542,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Beefy",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-2",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-2",
         "stablePositionIdentityAvailable": false,
         "label": "USDC+cbHYPE",
         "positionType": "Farming",
-        "usdValue": 445.49,
-        "displayedUSDValue": "$445.49",
+        "usdValue": 447.47,
+        "displayedUSDValue": "$447.47",
         "underlying": [
           {
             "symbol": "USDC",
-            "amount": 262.0582,
-            "displayedAmount": "262.0582",
+            "amount": 264.1698,
+            "displayedAmount": "264.1698",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -586,8 +564,8 @@
           },
           {
             "symbol": "cbHYPE",
-            "amount": 2.6954,
-            "displayedAmount": "2.6954",
+            "amount": 2.668,
+            "displayedAmount": "2.6680",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -596,10 +574,10 @@
           },
           {
             "symbol": "AERO",
-            "amount": 14.1471,
-            "displayedAmount": "14.1471",
+            "amount": 16.3443,
+            "displayedAmount": "16.3443",
             "role": "reward",
-            "usdValue": 5.38,
+            "usdValue": 6.13,
             "chain": "base",
             "tokenId": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
             "sourceUrl": "https://debank.com/token/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
@@ -609,20 +587,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Beefy",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-3",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-3",
         "stablePositionIdentityAvailable": false,
         "label": "WETH+METAc",
         "positionType": "Farming",
-        "usdValue": 2.44,
-        "displayedUSDValue": "$2.44",
+        "usdValue": 2.45,
+        "displayedUSDValue": "$2.45",
         "underlying": [
           {
             "symbol": "WETH",
-            "amount": 0.0011,
-            "displayedAmount": "0.0011",
+            "amount": 0.0005,
+            "displayedAmount": "0.0005",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -631,8 +609,8 @@
           },
           {
             "symbol": "METAc",
-            "amount": 0.0005,
-            "displayedAmount": "0.0005",
+            "amount": 0.0017,
+            "displayedAmount": "0.0017",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -641,8 +619,8 @@
           },
           {
             "symbol": "AERO",
-            "amount": 1.2147,
-            "displayedAmount": "1.2147",
+            "amount": 1.2368,
+            "displayedAmount": "1.2368",
             "role": "reward",
             "usdValue": 0.46,
             "chain": "base",
@@ -654,75 +632,75 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Aave V3",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "WETH",
         "positionType": "Lending",
-        "usdValue": 2219.02,
-        "displayedUSDValue": "$2,219.02",
+        "usdValue": 2293.48,
+        "displayedUSDValue": "$2,293.48",
         "underlying": [
           {
             "symbol": "WETH",
-            "amount": 1.5093,
-            "displayedAmount": "1.5093",
+            "amount": 1.5094,
+            "displayedAmount": "1.5094",
             "role": "supplied",
-            "usdValue": 2219.02,
+            "usdValue": 2293.48,
             "chain": "base",
             "tokenId": "0x4200000000000000000000000000000000000006",
             "sourceUrl": "https://debank.com/token/base/0x4200000000000000000000000000000000000006"
           }
         ],
         "identityLimitation": "Observation row identifier only. Stable pool, vault or market identifier unavailable.",
-        "healthFactor": 1.52
+        "healthFactor": 1.58
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Aave V3",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-22:row-1",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-23:row-1",
         "stablePositionIdentityAvailable": false,
         "label": "USDC",
         "positionType": "Lending",
-        "usdValue": 1223.94,
-        "displayedUSDValue": "$1,223.94",
+        "usdValue": 1224.1,
+        "displayedUSDValue": "$1,224.10",
         "underlying": [
           {
             "symbol": "USDC",
-            "amount": 1222.596,
-            "displayedAmount": "1,222.5960",
+            "amount": 1222.7497,
+            "displayedAmount": "1,222.7497",
             "role": "borrowed",
-            "usdValue": 1223.94,
+            "usdValue": 1224.1,
             "chain": "base",
             "tokenId": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
             "sourceUrl": "https://debank.com/token/base/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
           }
         ],
         "identityLimitation": "Observation row identifier only. Stable pool, vault or market identifier unavailable.",
-        "healthFactor": 1.52,
-        "debtUSD": 1223.94
+        "healthFactor": 1.58,
+        "debtUSD": 1224.1
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Hyperliquid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "Main-Account Vaults",
         "positionType": "Yield",
-        "usdValue": 380.12,
-        "displayedUSDValue": "$380.12",
+        "usdValue": 380.36,
+        "displayedUSDValue": "$380.36",
         "underlying": [
           {
             "symbol": "USDC",
-            "amount": 380.1167,
-            "displayedAmount": "380.1167",
+            "amount": 380.3555,
+            "displayedAmount": "380.3555",
             "role": "vault",
-            "usdValue": 380.12,
+            "usdValue": 380.36,
             "chain": null,
             "tokenId": "cbc85c2463806ead7328a5da06425a2b",
             "sourceUrl": "https://debank.com/token/undefined/cbc85c2463806ead7328a5da06425a2b"
@@ -732,10 +710,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Hyperliquid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-1",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-1",
         "stablePositionIdentityAvailable": false,
         "label": "Main-Account Vaults",
         "positionType": "Yield",
@@ -757,10 +735,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Hyperliquid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-2",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-2",
         "stablePositionIdentityAvailable": false,
         "label": "Main-Account Vaults",
         "positionType": "Yield",
@@ -782,10 +760,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Hyperliquid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-3",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-3",
         "stablePositionIdentityAvailable": false,
         "label": "Main-Account Perps Withdrawable",
         "positionType": "Deposit",
@@ -807,10 +785,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Hyperliquid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-4",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-4",
         "stablePositionIdentityAvailable": false,
         "label": "Main-Account Spot",
         "positionType": "Deposit",
@@ -832,10 +810,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Hyperliquid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-5",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-5",
         "stablePositionIdentityAvailable": false,
         "label": "Referral Rewards",
         "positionType": "Rewards",
@@ -857,20 +835,20 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Curve",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "BRLOC",
         "positionType": "Liquidity Pool",
-        "usdValue": 396.89,
-        "displayedUSDValue": "$396.89",
+        "usdValue": 412.29,
+        "displayedUSDValue": "$412.29",
         "underlying": [
           {
             "symbol": "BRLV",
-            "amount": 418.0787,
-            "displayedAmount": "418.0787",
+            "amount": 447.8749,
+            "displayedAmount": "447.8749",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -879,8 +857,8 @@
           },
           {
             "symbol": "BRZ",
-            "amount": 715.4128,
-            "displayedAmount": "715.4128",
+            "amount": 815.8024,
+            "displayedAmount": "815.8024",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -889,8 +867,8 @@
           },
           {
             "symbol": "wBRL",
-            "amount": 583.7693,
-            "displayedAmount": "583.7693",
+            "amount": 577.9669,
+            "displayedAmount": "577.9669",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -899,8 +877,8 @@
           },
           {
             "symbol": "BRLA",
-            "amount": 499.9887,
-            "displayedAmount": "499.9887",
+            "amount": 412.5015,
+            "displayedAmount": "412.5015",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -909,8 +887,8 @@
           },
           {
             "symbol": "BRS",
-            "amount": 537.1737,
-            "displayedAmount": "537.1737",
+            "amount": 500.8199,
+            "displayedAmount": "500.8199",
             "role": "pool",
             "usdValue": null,
             "chain": "base",
@@ -922,22 +900,22 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Fluid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "syrupUSDC",
         "positionType": "Lending",
-        "usdValue": 703.69,
-        "displayedUSDValue": "$703.69",
+        "usdValue": 704.09,
+        "displayedUSDValue": "$704.09",
         "underlying": [
           {
             "symbol": "syrupUSDC",
             "amount": 586.9412,
             "displayedAmount": "586.9412",
             "role": "supplied",
-            "usdValue": 703.69,
+            "usdValue": 704.09,
             "chain": "base",
             "tokenId": "0x660975730059246a68521a3e2fbd4740173100f5",
             "sourceUrl": "https://debank.com/token/base/0x660975730059246a68521a3e2fbd4740173100f5"
@@ -948,22 +926,22 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Fluid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-1",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-1",
         "stablePositionIdentityAvailable": false,
         "label": "USDC",
         "positionType": "Lending",
-        "usdValue": 523.78,
-        "displayedUSDValue": "$523.78",
+        "usdValue": 523.85,
+        "displayedUSDValue": "$523.85",
         "underlying": [
           {
             "symbol": "USDC",
-            "amount": 523.2019,
-            "displayedAmount": "523.2019",
+            "amount": 523.2703,
+            "displayedAmount": "523.2703",
             "role": "supplied",
-            "usdValue": 523.78,
+            "usdValue": 523.85,
             "chain": "base",
             "tokenId": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
             "sourceUrl": "https://debank.com/token/base/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
@@ -974,22 +952,22 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Fluid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-2",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-2",
         "stablePositionIdentityAvailable": false,
         "label": "USDC",
         "positionType": "Lending",
-        "usdValue": 1071.84,
-        "displayedUSDValue": "$1,071.84",
+        "usdValue": 1072.01,
+        "displayedUSDValue": "$1,072.01",
         "underlying": [
           {
             "symbol": "USDC",
-            "amount": 1070.657,
-            "displayedAmount": "1,070.6570",
+            "amount": 1070.8337,
+            "displayedAmount": "1,070.8337",
             "role": "borrowed",
-            "usdValue": 1071.84,
+            "usdValue": 1072.01,
             "chain": "base",
             "tokenId": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
             "sourceUrl": "https://debank.com/token/base/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
@@ -997,14 +975,14 @@
         ],
         "identityLimitation": "Observation row identifier only. Stable pool, vault or market identifier unavailable.",
         "healthFactor": 1.03,
-        "debtUSD": 1071.84
+        "debtUSD": 1072.01
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Fluid",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-3",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-3",
         "stablePositionIdentityAvailable": false,
         "label": "FLUID",
         "positionType": "Rewards",
@@ -1026,10 +1004,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": null,
         "protocol": "Polymarket",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_polymarket:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_polymarket:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "Will bitcoin hit $1m before GTA VI?",
         "positionType": "Prediction",
@@ -1047,10 +1025,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Aerodrome",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "AERO",
         "positionType": "Locked",
@@ -1082,10 +1060,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Moonwell",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "WELL",
         "positionType": "Lending",
@@ -1107,10 +1085,10 @@
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "observedAt": "2026-12-22T12:05:17.795Z",
+        "observedAt": "2026-12-23T12:04:10.908Z",
         "chain": "base",
         "protocol": "Merkl",
-        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-22:row-0",
+        "positionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "USDC",
         "positionType": "Rewards",
@@ -1132,20 +1110,20 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb",
         "stablePositionIdentityAvailable": true,
         "label": "ARC",
-        "usdValue": 18336.23,
+        "usdValue": 18953.24,
         "underlying": [
           {
             "symbol": "ARC",
             "amount": 27526700.7523,
             "displayedAmount": "27,526,700.7523",
             "role": "wallet",
-            "usdValue": 18336.23,
+            "usdValue": 18953.24,
             "chain": "base",
             "tokenId": "0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb",
             "sourceUrl": "https://debank.com/token/base/0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb"
@@ -1154,20 +1132,20 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0x4200000000000000000000000000000000000006",
         "stablePositionIdentityAvailable": true,
         "label": "WETH",
-        "usdValue": 958.1,
+        "usdValue": 990.21,
         "underlying": [
           {
             "symbol": "WETH",
             "amount": 0.6517,
             "displayedAmount": "0.6517",
             "role": "wallet",
-            "usdValue": 958.1,
+            "usdValue": 990.21,
             "chain": "base",
             "tokenId": "0x4200000000000000000000000000000000000006",
             "sourceUrl": "https://debank.com/token/base/0x4200000000000000000000000000000000000006"
@@ -1176,20 +1154,20 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:base",
         "stablePositionIdentityAvailable": true,
         "label": "ETH",
-        "usdValue": 205.72,
+        "usdValue": 212.68,
         "underlying": [
           {
             "symbol": "ETH",
             "amount": 0.1399,
             "displayedAmount": "0.1399",
             "role": "wallet",
-            "usdValue": 205.72,
+            "usdValue": 212.68,
             "chain": "base",
             "tokenId": "base",
             "sourceUrl": "https://debank.com/token/base/base"
@@ -1198,20 +1176,20 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c",
         "stablePositionIdentityAvailable": true,
         "label": "UP",
-        "usdValue": 19.72,
+        "usdValue": 20.29,
         "underlying": [
           {
             "symbol": "UP",
             "amount": 343113.0277,
             "displayedAmount": "343,113.0277",
             "role": "wallet",
-            "usdValue": 19.72,
+            "usdValue": 20.29,
             "chain": "base",
             "tokenId": "0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c",
             "sourceUrl": "https://debank.com/token/base/0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c"
@@ -1220,20 +1198,20 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0xecff4d80f54cf55c626e52f304a8891645961e72",
         "stablePositionIdentityAvailable": true,
         "label": "DAG",
-        "usdValue": 2.4,
+        "usdValue": 2.36,
         "underlying": [
           {
             "symbol": "DAG",
             "amount": 10800.6148,
             "displayedAmount": "10,800.6148",
             "role": "wallet",
-            "usdValue": 2.4,
+            "usdValue": 2.36,
             "chain": "base",
             "tokenId": "0xecff4d80f54cf55c626e52f304a8891645961e72",
             "sourceUrl": "https://debank.com/token/base/0xecff4d80f54cf55c626e52f304a8891645961e72"
@@ -1242,7 +1220,7 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "eth",
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:eth:wallet:eth",
@@ -1264,7 +1242,7 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Wallet",
         "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
@@ -1286,15 +1264,15 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Aerodrome",
-        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-22:row-0",
+        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "WETH+ARC",
         "positionType": "Liquidity Pool",
-        "usdValue": 3450.06,
-        "displayedUSDValue": "$3,450.06",
+        "usdValue": 3565.92,
+        "displayedUSDValue": "$3,565.92",
         "underlying": [
           {
             "symbol": "WETH",
@@ -1321,63 +1299,63 @@
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Aave V3",
-        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-22:row-0",
+        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "WETH",
         "positionType": "Lending",
-        "usdValue": 2810.77,
-        "displayedUSDValue": "$2,810.77",
+        "usdValue": 2905.08,
+        "displayedUSDValue": "$2,905.08",
         "underlying": [
           {
             "symbol": "WETH",
-            "amount": 1.9118,
-            "displayedAmount": "1.9118",
+            "amount": 1.9119,
+            "displayedAmount": "1.9119",
             "role": "supplied",
-            "usdValue": 2810.77,
+            "usdValue": 2905.08,
             "chain": "base",
             "tokenId": "0x4200000000000000000000000000000000000006",
             "sourceUrl": "https://debank.com/token/base/0x4200000000000000000000000000000000000006"
           }
         ],
         "identityLimitation": "Observation row identifier only. Stable pool, vault or market identifier unavailable.",
-        "healthFactor": 1.22
+        "healthFactor": 1.26
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Aave V3",
-        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-22:row-1",
+        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-23:row-1",
         "stablePositionIdentityAvailable": false,
         "label": "USDC",
         "positionType": "Lending",
-        "usdValue": 1941.14,
-        "displayedUSDValue": "$1,941.14",
+        "usdValue": 1941.38,
+        "displayedUSDValue": "$1,941.38",
         "underlying": [
           {
             "symbol": "USDC",
-            "amount": 1939.0024,
-            "displayedAmount": "1,939.0024",
+            "amount": 1939.2461,
+            "displayedAmount": "1,939.2461",
             "role": "borrowed",
-            "usdValue": 1941.14,
+            "usdValue": 1941.38,
             "chain": "base",
             "tokenId": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
             "sourceUrl": "https://debank.com/token/base/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
           }
         ],
         "identityLimitation": "Observation row identifier only. Stable pool, vault or market identifier unavailable.",
-        "healthFactor": 1.22,
-        "debtUSD": 1941.14
+        "healthFactor": 1.26,
+        "debtUSD": 1941.38
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "observedAt": "2026-12-22T12:05:17.816Z",
+        "observedAt": "2026-12-23T12:04:10.830Z",
         "chain": "base",
         "protocol": "Merkl",
-        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-22:row-0",
+        "positionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-23:row-0",
         "stablePositionIdentityAvailable": false,
         "label": "USDC",
         "positionType": "Rewards",
@@ -1400,32 +1378,32 @@
     ]
   },
   "positionChanges": {
-    "baselineAsOf": "2026-12-21T12:03:42.565Z",
-    "currentAsOf": "2026-12-22T12:05:17.816Z",
-    "baselineSource": "https://github.com/joaoCarvalho1000/robert-log-public/blob/main/daily-insights/2026-12-21.json",
+    "baselineAsOf": "2026-12-22T12:05:17.816Z",
+    "currentAsOf": "2026-12-23T12:04:10.908Z",
+    "baselineSource": "https://github.com/joaoCarvalho1000/robert-log-public/blob/main/daily-insights/2026-12-22.json",
     "coverage": "Equally complete displayed all-chain totals and protocol sections. Individual pools are not matched without stable identifiers. Missing rows remain unknown.",
     "interpretation": "Quantity differences are balance changes, not evidence of trading. USD differences are changes in mark-to-market valuation, not realized profit. Values and amounts use displayed precision.",
     "total": {
       "comparisonLevel": "all-chain displayed wallet totals",
-      "previousUSD": 32033,
-      "currentUSD": 31451,
-      "usdDelta": -582,
-      "percentageDelta": -1.8168763462679112
+      "previousUSD": 31451,
+      "currentUSD": 32551,
+      "usdDelta": 1100,
+      "percentageDelta": 3.497504053925153
     },
     "wallets": [
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "previousUSD": 7742,
-        "currentUSD": 7609,
-        "usdDelta": -133,
-        "percentageDelta": -1.7179023508137432
+        "previousUSD": 7609,
+        "currentUSD": 7843,
+        "usdDelta": 234,
+        "percentageDelta": 3.0753055592062033
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
-        "previousUSD": 24291,
-        "currentUSD": 23842,
-        "usdDelta": -449,
-        "percentageDelta": -1.8484212259684656
+        "previousUSD": 23842,
+        "currentUSD": 24708,
+        "usdDelta": 866,
+        "percentageDelta": 3.632245616978441
       }
     ],
     "protocols": [
@@ -1435,10 +1413,10 @@
         "protocol": "Wallet",
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:Wallet",
         "comparisonLevel": "protocol aggregate",
-        "previousUSD": 4116,
-        "currentUSD": 4028,
-        "usdDelta": -88,
-        "percentageDelta": -2.1379980563654035
+        "previousUSD": 4028,
+        "currentUSD": 4153,
+        "usdDelta": 125,
+        "percentageDelta": 3.1032770605759685
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -1446,10 +1424,10 @@
         "protocol": "Beefy",
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy",
         "comparisonLevel": "protocol aggregate",
-        "previousUSD": 1567,
-        "currentUSD": 1543,
-        "usdDelta": -24,
-        "percentageDelta": -1.5315890236119976
+        "previousUSD": 1543,
+        "currentUSD": 1562,
+        "usdDelta": 19,
+        "percentageDelta": 1.2313674659753726
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -1457,14 +1435,14 @@
         "protocol": "Aave V3",
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3",
         "comparisonLevel": "protocol aggregate",
-        "previousUSD": 1036,
-        "currentUSD": 995,
-        "usdDelta": -41,
-        "percentageDelta": -3.9575289575289574,
-        "previousHealthFactor": 1.55,
-        "currentHealthFactor": 1.52,
-        "previousDebtUSD": 1223.3,
-        "currentDebtUSD": 1223.94
+        "previousUSD": 995,
+        "currentUSD": 1069,
+        "usdDelta": 74,
+        "percentageDelta": 7.4371859296482405,
+        "previousHealthFactor": 1.52,
+        "currentHealthFactor": 1.58,
+        "previousDebtUSD": 1223.94,
+        "currentDebtUSD": 1224.1
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -1483,10 +1461,10 @@
         "protocol": "Curve",
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve",
         "comparisonLevel": "protocol aggregate",
-        "previousUSD": 377,
-        "currentUSD": 397,
-        "usdDelta": 20,
-        "percentageDelta": 5.305039787798409
+        "previousUSD": 397,
+        "currentUSD": 412,
+        "usdDelta": 15,
+        "percentageDelta": 3.7783375314861463
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -1500,8 +1478,8 @@
         "percentageDelta": 0,
         "previousHealthFactor": 1.03,
         "currentHealthFactor": 1.03,
-        "previousDebtUSD": 1071.23,
-        "currentDebtUSD": 1071.84
+        "previousDebtUSD": 1071.84,
+        "currentDebtUSD": 1072.01
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -1550,10 +1528,10 @@
         "protocol": "Wallet",
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:Wallet",
         "comparisonLevel": "protocol aggregate",
-        "previousUSD": 19859,
-        "currentUSD": 19522,
-        "usdDelta": -337,
-        "percentageDelta": -1.6969635933329976
+        "previousUSD": 19522,
+        "currentUSD": 20179,
+        "usdDelta": 657,
+        "percentageDelta": 3.3654338694805856
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
@@ -1561,10 +1539,10 @@
         "protocol": "Aerodrome",
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome",
         "comparisonLevel": "protocol aggregate",
-        "previousUSD": 3511,
-        "currentUSD": 3450,
-        "usdDelta": -61,
-        "percentageDelta": -1.7373967530618057
+        "previousUSD": 3450,
+        "currentUSD": 3566,
+        "usdDelta": 116,
+        "percentageDelta": 3.3623188405797104
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
@@ -1572,14 +1550,14 @@
         "protocol": "Aave V3",
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3",
         "comparisonLevel": "protocol aggregate",
-        "previousUSD": 921,
-        "currentUSD": 870,
-        "usdDelta": -51,
-        "percentageDelta": -5.537459283387622,
-        "previousHealthFactor": 1.24,
-        "currentHealthFactor": 1.22,
-        "previousDebtUSD": 1940.12,
-        "currentDebtUSD": 1941.14
+        "previousUSD": 870,
+        "currentUSD": 964,
+        "usdDelta": 94,
+        "percentageDelta": 10.804597701149426,
+        "previousHealthFactor": 1.22,
+        "currentHealthFactor": 1.26,
+        "previousDebtUSD": 1941.14,
+        "currentDebtUSD": 1941.38
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
@@ -1603,10 +1581,10 @@
         "currentAmount": 0.9173,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 1570.11,
-        "currentUSD": 1544.03,
-        "usdDelta": -26.08,
-        "percentageDelta": -1.6610301189088617
+        "previousUSD": 1544.03,
+        "currentUSD": 1593.52,
+        "usdDelta": 49.49,
+        "percentageDelta": 3.2052486026825906
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:base",
@@ -1618,10 +1596,10 @@
         "currentAmount": 0.6793,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 1016.61,
-        "currentUSD": 998.5,
-        "usdDelta": -18.11,
-        "percentageDelta": -1.7814107671575148
+        "previousUSD": 998.5,
+        "currentUSD": 1032.28,
+        "usdDelta": 33.78,
+        "percentageDelta": 3.383074611917874
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb2000000000000000000002d0ba3164cc74f58b7",
@@ -1633,25 +1611,10 @@
         "currentAmount": 0.7627,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 224.32,
-        "currentUSD": 220.26,
-        "usdDelta": -4.06,
-        "percentageDelta": -1.8099144079885887
-      },
-      {
-        "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb200000000000000000000451d033a5000cb479e",
-        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "chain": "base",
-        "protocol": "Wallet",
-        "tokenId": "0xb200000000000000000000451d033a5000cb479e",
-        "previousAmount": 3.2499,
-        "currentAmount": 3.2499,
-        "amountDelta": 0,
-        "amountPercentageDelta": 0,
-        "previousUSD": 215.4,
-        "currentUSD": 214.33,
-        "usdDelta": -1.07,
-        "percentageDelta": -0.49675023212627356
+        "previousUSD": 220.26,
+        "currentUSD": 222.34,
+        "usdDelta": 2.08,
+        "percentageDelta": 0.9443385090347829
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x4200000000000000000000000000000000000006",
@@ -1663,10 +1626,25 @@
         "currentAmount": 0.143,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 214.06,
-        "currentUSD": 210.28,
-        "usdDelta": -3.78,
-        "percentageDelta": -1.7658600392413348
+        "previousUSD": 210.28,
+        "currentUSD": 217.37,
+        "usdDelta": 7.09,
+        "percentageDelta": 3.3716948830131273
+      },
+      {
+        "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb200000000000000000000451d033a5000cb479e",
+        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
+        "chain": "base",
+        "protocol": "Wallet",
+        "tokenId": "0xb200000000000000000000451d033a5000cb479e",
+        "previousAmount": 3.2499,
+        "currentAmount": 3.2499,
+        "amountDelta": 0,
+        "amountPercentageDelta": 0,
+        "previousUSD": 214.33,
+        "currentUSD": 215.47,
+        "usdDelta": 1.14,
+        "percentageDelta": 0.5318900760509431
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c",
@@ -1678,10 +1656,10 @@
         "currentAmount": 3444375.7134,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 209.79,
-        "currentUSD": 197.94,
-        "usdDelta": -11.85,
-        "percentageDelta": -5.648505648505646
+        "previousUSD": 197.94,
+        "currentUSD": 203.68,
+        "usdDelta": 5.74,
+        "percentageDelta": 2.8998686470647717
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb",
@@ -1693,10 +1671,10 @@
         "currentAmount": 262643.4584,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 177.96,
-        "currentUSD": 174.95,
-        "usdDelta": -3.01,
-        "percentageDelta": -1.6913913238930205
+        "previousUSD": 174.95,
+        "currentUSD": 180.84,
+        "usdDelta": 5.89,
+        "percentageDelta": 3.3666761931980655
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb20000000000000000000078ee7ce2fe4908108c",
@@ -1708,25 +1686,10 @@
         "currentAmount": 1.2449,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 179.44,
-        "currentUSD": 167.58,
-        "usdDelta": -11.86,
-        "percentageDelta": -6.609451627284877
-      },
-      {
-        "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
-        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "chain": "base",
-        "protocol": "Wallet",
-        "tokenId": "0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
-        "previousAmount": 128.1131,
-        "currentAmount": 128.1131,
-        "amountDelta": 0,
-        "amountPercentageDelta": 0,
-        "previousUSD": 127.86,
-        "currentUSD": 128.12,
-        "usdDelta": 0.26,
-        "percentageDelta": 0.20334741123103792
+        "previousUSD": 167.58,
+        "currentUSD": 168.37,
+        "usdDelta": 0.79,
+        "percentageDelta": 0.4714166368301659
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xb2000000000000000000008501b13360000cb2ec",
@@ -1738,10 +1701,25 @@
         "currentAmount": 0.199,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 128.85,
-        "currentUSD": 122.68,
-        "usdDelta": -6.17,
-        "percentageDelta": -4.788513775708178
+        "previousUSD": 122.68,
+        "currentUSD": 142.06,
+        "usdDelta": 19.38,
+        "percentageDelta": 15.797195956961197
+      },
+      {
+        "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
+        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
+        "chain": "base",
+        "protocol": "Wallet",
+        "tokenId": "0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
+        "previousAmount": 128.1131,
+        "currentAmount": 128.1131,
+        "amountDelta": 0,
+        "amountPercentageDelta": 0,
+        "previousUSD": 128.12,
+        "currentUSD": 128.24,
+        "usdDelta": 0.12,
+        "percentageDelta": 0.09366219169528922
       },
       {
         "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
@@ -1753,25 +1731,10 @@
         "currentAmount": 107.8258,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 42.91,
-        "currentUSD": 40.99,
-        "usdDelta": -1.92,
-        "percentageDelta": -4.474481472850139
-      },
-      {
-        "matchedPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base:wallet:0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-        "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
-        "chain": "base",
-        "protocol": "Wallet",
-        "tokenId": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-        "previousAmount": 10.9087,
-        "currentAmount": 10.9087,
-        "amountDelta": 0,
-        "amountPercentageDelta": 0,
-        "previousUSD": 4.34,
-        "currentUSD": 4.15,
-        "usdDelta": -0.19,
-        "percentageDelta": -4.377880184331786
+        "previousUSD": 40.99,
+        "currentUSD": 40.42,
+        "usdDelta": -0.57,
+        "percentageDelta": -1.3905830690412302
       },
       {
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0xb83dbf23dca15ff1bd8827a6cf01e2b82a356bdb",
@@ -1783,10 +1746,10 @@
         "currentAmount": 27526700.7523,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 18651.09,
-        "currentUSD": 18336.23,
-        "usdDelta": -314.86,
-        "percentageDelta": -1.6881587081505722
+        "previousUSD": 18336.23,
+        "currentUSD": 18953.24,
+        "usdDelta": 617.01,
+        "percentageDelta": 3.3649774244760353
       },
       {
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0x4200000000000000000000000000000000000006",
@@ -1798,10 +1761,10 @@
         "currentAmount": 0.6517,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 975.32,
-        "currentUSD": 958.1,
-        "usdDelta": -17.22,
-        "percentageDelta": -1.7655743755895528
+        "previousUSD": 958.1,
+        "currentUSD": 990.21,
+        "usdDelta": 32.11,
+        "percentageDelta": 3.3514246947082786
       },
       {
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:base",
@@ -1813,10 +1776,10 @@
         "currentAmount": 0.1399,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 209.45,
-        "currentUSD": 205.72,
-        "usdDelta": -3.73,
-        "percentageDelta": -1.7808546192408643
+        "previousUSD": 205.72,
+        "currentUSD": 212.68,
+        "usdDelta": 6.96,
+        "percentageDelta": 3.38323935446238
       },
       {
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0x9e271ec4d66f2b400ad92de8a10e5c9c1914259c",
@@ -1828,10 +1791,10 @@
         "currentAmount": 343113.0277,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 20.9,
-        "currentUSD": 19.72,
-        "usdDelta": -1.18,
-        "percentageDelta": -5.645933014354066
+        "previousUSD": 19.72,
+        "currentUSD": 20.29,
+        "usdDelta": 0.57,
+        "percentageDelta": 2.890466531440164
       },
       {
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base:wallet:0xecff4d80f54cf55c626e52f304a8891645961e72",
@@ -1843,10 +1806,10 @@
         "currentAmount": 10800.6148,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 2.51,
-        "currentUSD": 2.4,
-        "usdDelta": -0.11,
-        "percentageDelta": -4.382470119521908
+        "previousUSD": 2.4,
+        "currentUSD": 2.36,
+        "usdDelta": -0.04,
+        "percentageDelta": -1.6666666666666683
       },
       {
         "matchedPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:eth:wallet:eth",
@@ -1890,17 +1853,17 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-0",
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-1"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-0",
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-1"
         ],
-        "previousAmount": 836.6307,
-        "currentAmount": 959.7275999999999,
-        "amountDelta": 123.09689999999989,
-        "amountPercentageDelta": 14.713409393176688,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-0",
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-1"
+        ],
+        "previousAmount": 959.7275999999999,
+        "currentAmount": 1358.3228,
+        "amountDelta": 398.5952,
+        "amountPercentageDelta": 41.532118071836216,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -1915,17 +1878,17 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-0",
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-3"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-0",
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-3"
         ],
-        "previousAmount": 0.40259999999999996,
-        "currentAmount": 0.3832,
-        "amountDelta": -0.019399999999999973,
-        "amountPercentageDelta": -4.818678589170386,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-0",
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-3"
+        ],
+        "previousAmount": 0.3832,
+        "currentAmount": 0.2966,
+        "amountDelta": -0.08660000000000001,
+        "amountPercentageDelta": -22.59916492693111,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -1940,15 +1903,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-1"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-1"
         ],
-        "previousAmount": 0.0041,
-        "currentAmount": 0.0037,
-        "amountDelta": -0.0004000000000000002,
-        "amountPercentageDelta": -9.756097560975613,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-1"
+        ],
+        "previousAmount": 0.0037,
+        "currentAmount": 0.0032,
+        "amountDelta": -0.0005,
+        "amountPercentageDelta": -13.513513513513514,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -1963,15 +1926,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-2"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-2"
         ],
-        "previousAmount": 261.8681,
-        "currentAmount": 262.0582,
-        "amountDelta": 0.19009999999997262,
-        "amountPercentageDelta": 0.07259379817548324,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-2"
+        ],
+        "previousAmount": 262.0582,
+        "currentAmount": 264.1698,
+        "amountDelta": 2.11160000000001,
+        "amountPercentageDelta": 0.8057752056604257,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -1986,15 +1949,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-2"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-2"
         ],
-        "previousAmount": 2.6982,
-        "currentAmount": 2.6954,
-        "amountDelta": -0.0028000000000001357,
-        "amountPercentageDelta": -0.10377288562746037,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-2"
+        ],
+        "previousAmount": 2.6954,
+        "currentAmount": 2.668,
+        "amountDelta": -0.027399999999999647,
+        "amountPercentageDelta": -1.0165467092082678,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -2009,21 +1972,21 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-2",
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-3"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-2",
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-3"
         ],
-        "previousAmount": 12.789,
-        "currentAmount": 15.3618,
-        "amountDelta": 2.572800000000001,
-        "amountPercentageDelta": 20.117288294628203,
-        "previousUSD": 5.09,
-        "currentUSD": 5.84,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-2",
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-3"
+        ],
+        "previousAmount": 15.3618,
+        "currentAmount": 17.5811,
+        "amountDelta": 2.2192999999999987,
+        "amountPercentageDelta": 14.446874715202638,
+        "previousUSD": 5.84,
+        "currentUSD": 6.59,
         "usdDelta": 0.75,
-        "percentageDelta": 14.734774066797643
+        "percentageDelta": 12.842465753424658
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -2035,15 +1998,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-21:row-3"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-3"
         ],
-        "previousAmount": 0.0002,
-        "currentAmount": 0.0005,
-        "amountDelta": 0.00030000000000000003,
-        "amountPercentageDelta": 150,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-3"
+        ],
+        "previousAmount": 0.0005,
+        "currentAmount": 0.0017,
+        "amountDelta": 0.0012,
+        "amountPercentageDelta": 240,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -2058,19 +2021,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-22:row-0"
         ],
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-23:row-0"
+        ],
         "previousAmount": 1.5093,
-        "currentAmount": 1.5093,
-        "amountDelta": 0,
-        "amountPercentageDelta": 0,
-        "previousUSD": 2258.82,
-        "currentUSD": 2219.02,
-        "usdDelta": -39.8,
-        "percentageDelta": -1.761981919763424
+        "currentAmount": 1.5094,
+        "amountDelta": 0.00009999999999998899,
+        "amountPercentageDelta": 0.006625588020936129,
+        "previousUSD": 2219.02,
+        "currentUSD": 2293.48,
+        "usdDelta": 74.46,
+        "percentageDelta": 3.355535326405352
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -2082,19 +2045,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-21:row-1"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-22:row-1"
         ],
-        "previousAmount": 1222.4432,
-        "currentAmount": 1222.596,
-        "amountDelta": 0.1528000000000702,
-        "amountPercentageDelta": 0.012499558261690212,
-        "previousUSD": 1223.3,
-        "currentUSD": 1223.94,
-        "usdDelta": 0.64,
-        "percentageDelta": 0.05231750183929536
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-23:row-1"
+        ],
+        "previousAmount": 1222.596,
+        "currentAmount": 1222.7497,
+        "amountDelta": 0.15370000000007167,
+        "amountPercentageDelta": 0.012571609918572585,
+        "previousUSD": 1223.94,
+        "currentUSD": 1224.1,
+        "usdDelta": 0.16,
+        "percentageDelta": 0.013072536235424488
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -2106,15 +2069,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-22:row-0"
         ],
-        "previousAmount": 378.0031,
-        "currentAmount": 418.0787,
-        "amountDelta": 40.07560000000001,
-        "amountPercentageDelta": 10.60192363501781,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-23:row-0"
+        ],
+        "previousAmount": 418.0787,
+        "currentAmount": 447.8749,
+        "amountDelta": 29.7962,
+        "amountPercentageDelta": 7.126935670245817,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -2129,15 +2092,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-22:row-0"
         ],
-        "previousAmount": 681.7598,
-        "currentAmount": 715.4128,
-        "amountDelta": 33.652999999999906,
-        "amountPercentageDelta": 4.936196003343099,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-23:row-0"
+        ],
+        "previousAmount": 715.4128,
+        "currentAmount": 815.8024,
+        "amountDelta": 100.38960000000009,
+        "amountPercentageDelta": 14.032401992248406,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -2152,15 +2115,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-22:row-0"
         ],
-        "previousAmount": 679.38,
-        "currentAmount": 583.7693,
-        "amountDelta": -95.61069999999995,
-        "amountPercentageDelta": -14.073228531896723,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-23:row-0"
+        ],
+        "previousAmount": 583.7693,
+        "currentAmount": 577.9669,
+        "amountDelta": -5.802400000000034,
+        "amountPercentageDelta": -0.9939542898196315,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -2175,15 +2138,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-22:row-0"
         ],
-        "previousAmount": 589.5621,
-        "currentAmount": 499.9887,
-        "amountDelta": -89.57339999999999,
-        "amountPercentageDelta": -15.193208654355495,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-23:row-0"
+        ],
+        "previousAmount": 499.9887,
+        "currentAmount": 412.5015,
+        "amountDelta": -87.48719999999997,
+        "amountPercentageDelta": -17.49783545108119,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -2198,15 +2161,15 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-22:row-0"
         ],
-        "previousAmount": 425.4132,
-        "currentAmount": 537.1737,
-        "amountDelta": 111.76050000000004,
-        "amountPercentageDelta": 26.271046596579524,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-23:row-0"
+        ],
+        "previousAmount": 537.1737,
+        "currentAmount": 500.8199,
+        "amountDelta": -36.353800000000035,
+        "amountPercentageDelta": -6.767606083469841,
         "previousUSD": null,
         "currentUSD": null,
         "usdDelta": null
@@ -2221,19 +2184,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-0"
         ],
-        "previousAmount": 585.5267,
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-0"
+        ],
+        "previousAmount": 586.9412,
         "currentAmount": 586.9412,
-        "amountDelta": 1.4144999999999754,
-        "amountPercentageDelta": 0.24157736957169934,
-        "previousUSD": 701.71,
-        "currentUSD": 703.69,
-        "usdDelta": 1.98,
-        "percentageDelta": 0.2821678471163327
+        "amountDelta": 0,
+        "amountPercentageDelta": 0,
+        "previousUSD": 703.69,
+        "currentUSD": 704.09,
+        "usdDelta": 0.4,
+        "percentageDelta": 0.056843212209918746
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -2245,19 +2208,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-21:row-1"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-1"
         ],
-        "previousAmount": 524.8268,
-        "currentAmount": 523.2019,
-        "amountDelta": -1.624900000000025,
-        "amountPercentageDelta": -0.30960690269628477,
-        "previousUSD": 525.19,
-        "currentUSD": 523.78,
-        "usdDelta": -1.41,
-        "percentageDelta": -0.26847426645596484
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-1"
+        ],
+        "previousAmount": 523.2019,
+        "currentAmount": 523.2703,
+        "amountDelta": 0.06839999999999691,
+        "amountPercentageDelta": 0.01307334701957254,
+        "previousUSD": 523.78,
+        "currentUSD": 523.85,
+        "usdDelta": 0.07,
+        "percentageDelta": 0.013364389629243198
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -2269,19 +2232,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-21:row-2"
-        ],
-        "currentPositionIds": [
           "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-2"
         ],
-        "previousAmount": 1070.4783,
-        "currentAmount": 1070.657,
-        "amountDelta": 0.17869999999993524,
-        "amountPercentageDelta": 0.016693472441238207,
-        "previousUSD": 1071.23,
-        "currentUSD": 1071.84,
-        "usdDelta": 0.61,
-        "percentageDelta": 0.05694388693370237
+        "currentPositionIds": [
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-2"
+        ],
+        "previousAmount": 1070.657,
+        "currentAmount": 1070.8337,
+        "amountDelta": 0.17669999999998254,
+        "amountPercentageDelta": 0.016503884997714727,
+        "previousUSD": 1071.84,
+        "currentUSD": 1072.01,
+        "usdDelta": 0.17,
+        "percentageDelta": 0.01586057620541058
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -2293,10 +2256,10 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-21:row-3"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-3"
         ],
         "currentPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-3"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-3"
         ],
         "previousAmount": 0.0018,
         "currentAmount": 0.0018,
@@ -2316,10 +2279,10 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-21:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-22:row-0"
         ],
         "currentPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-22:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-23:row-0"
         ],
         "previousAmount": 1,
         "currentAmount": 1,
@@ -2339,19 +2302,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-21:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-22:row-0"
         ],
         "currentPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-22:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-23:row-0"
         ],
         "previousAmount": 0.166,
         "currentAmount": 0.166,
         "amountDelta": 0,
         "amountPercentageDelta": 0,
-        "previousUSD": 0.07,
+        "previousUSD": 0.06,
         "currentUSD": 0.06,
-        "usdDelta": -0.01,
-        "percentageDelta": -14.285714285714295
+        "usdDelta": 0,
+        "percentageDelta": 0
       },
       {
         "wallet": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
@@ -2363,10 +2326,10 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-21:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-22:row-0"
         ],
         "currentPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-22:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-23:row-0"
         ],
         "previousAmount": 74.9821,
         "currentAmount": 74.9821,
@@ -2387,10 +2350,10 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-21:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-22:row-0"
         ],
         "currentPositionIds": [
-          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-22:row-0"
+          "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-23:row-0"
         ],
         "previousAmount": 0.0001,
         "currentAmount": 0.0001,
@@ -2410,10 +2373,10 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-21:row-0"
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-22:row-0"
         ],
         "currentPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-22:row-0"
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-23:row-0"
         ],
         "previousAmount": 1.1709,
         "currentAmount": 1.1709,
@@ -2433,10 +2396,10 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-21:row-0"
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-22:row-0"
         ],
         "currentPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-22:row-0"
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-23:row-0"
         ],
         "previousAmount": 2595039.9097,
         "currentAmount": 2595039.9097,
@@ -2456,19 +2419,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-21:row-0"
-        ],
-        "currentPositionIds": [
           "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-22:row-0"
         ],
-        "previousAmount": 1.9117,
-        "currentAmount": 1.9118,
+        "currentPositionIds": [
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-23:row-0"
+        ],
+        "previousAmount": 1.9118,
+        "currentAmount": 1.9119,
         "amountDelta": 0.00009999999999998899,
-        "amountPercentageDelta": 0.005230946278181148,
-        "previousUSD": 2861.19,
-        "currentUSD": 2810.77,
-        "usdDelta": -50.42,
-        "percentageDelta": -1.7622038382631027
+        "amountPercentageDelta": 0.005230672664504079,
+        "previousUSD": 2810.77,
+        "currentUSD": 2905.08,
+        "usdDelta": 94.31,
+        "percentageDelta": 3.355308331880586
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
@@ -2480,19 +2443,19 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-21:row-1"
-        ],
-        "currentPositionIds": [
           "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-22:row-1"
         ],
-        "previousAmount": 1938.76,
-        "currentAmount": 1939.0024,
-        "amountDelta": 0.24240000000008877,
-        "amountPercentageDelta": 0.012502836864804759,
-        "previousUSD": 1940.12,
-        "currentUSD": 1941.14,
-        "usdDelta": 1.02,
-        "percentageDelta": 0.05257406758345923
+        "currentPositionIds": [
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-23:row-1"
+        ],
+        "previousAmount": 1939.0024,
+        "currentAmount": 1939.2461,
+        "amountDelta": 0.2436999999999898,
+        "amountPercentageDelta": 0.012568318636428186,
+        "previousUSD": 1941.14,
+        "currentUSD": 1941.38,
+        "usdDelta": 0.24,
+        "percentageDelta": 0.012363868654502461
       },
       {
         "wallet": "0x3e33Be1294d66D8B468407416f2DA777802a531d",
@@ -2504,10 +2467,10 @@
         "comparisonLevel": "visible protocol token aggregate",
         "matchBasis": "Exact wallet, chain, protocol, role and token identity. Individual pool matching unavailable.",
         "previousPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-21:row-0"
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-22:row-0"
         ],
         "currentPositionIds": [
-          "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-22:row-0"
+          "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-23:row-0"
         ],
         "previousAmount": 0.0005,
         "currentAmount": 0.0005,
@@ -2520,297 +2483,293 @@
     ],
     "positionLevelComparisonUnavailable": [
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-1",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-1",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-2",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-2",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-22:row-3",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_beefy:2026-12-23:row-3",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-22:row-1",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aave3:2026-12-23:row-1",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-1",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-1",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-2",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-2",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-3",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-3",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-4",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-4",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-22:row-5",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_hyperliquid:2026-12-23:row-5",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_curve:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-1",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-1",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-2",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-2",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-22:row-3",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_fluid:2026-12-23:row-3",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_polymarket:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:_polymarket:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_aerodrome:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_moonwell:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-22:row-0",
+        "currentPositionId": "0xaa1e4cc6d033918525e0d0b89be790a6c932bac9:base_merkl:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-22:row-0",
+        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aerodrome:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-22:row-0",
+        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-22:row-1",
+        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_aave3:2026-12-23:row-1",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       },
       {
-        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-22:row-0",
+        "currentPositionId": "0x3e33be1294d66d8b468407416f2da777802a531d:base_merkl:2026-12-23:row-0",
         "reason": "Observation row identifier only. Stable pool, vault or market identifier unavailable."
       }
     ],
     "unmatched": []
   },
-  "research": {
-    "editionDate": "2026-12-22",
-    "editionTimezone": "America/Sao_Paulo",
-    "startedAt": "2026-12-22T12:01:39Z",
-    "windowStart": "2026-12-21T12:01:39Z",
-    "windowEnd": "2026-12-22T12:06:57.806Z",
-    "portfolioFeedVerifiedAt": "2026-12-21T21:42:11.894Z",
-    "baselineSource": "https://github.com/joaoCarvalho1000/robert-log-public/blob/main/daily-insights/2026-12-21.json",
-    "marketEvidence": {
+  "researchMetadata": {
+    "editionDate": "2026-12-23",
+    "editionTimeZone": "America/Sao_Paulo",
+    "researchWindowStart": "2026-12-22T12:01:17Z",
+    "researchWindowEnd": "2026-12-23T12:06:07.712Z",
+    "market": {
+      "observedAt": "2026-12-23T12:04:56.973Z",
       "prices": {
-        "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cethereum%2Csolana&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
-        "observedAt": "2026-12-22T12:05:33.734Z",
+        "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
         "status": 200,
         "data": {
           "bitcoin": {
-            "usd": 45269,
-            "usd_24h_change": 0.36790605127244796,
-            "last_updated_at": 1797941088
+            "usd": 47154,
+            "usd_24h_change": 4.219210112875017,
+            "last_updated_at": 1798027473
           },
           "ethereum": {
-            "usd": 1468.83,
-            "usd_24h_change": -1.817603667568777,
-            "last_updated_at": 1797941088
+            "usd": 1518.04,
+            "usd_24h_change": 3.3449455329659274,
+            "last_updated_at": 1798027465
           },
           "solana": {
-            "usd": 57.32,
-            "usd_24h_change": -0.9807298106874128,
-            "last_updated_at": 1797941072
+            "usd": 59.01,
+            "usd_24h_change": 2.931275285650025,
+            "last_updated_at": 1798027473
           }
         }
       },
       "global": {
         "url": "https://api.coingecko.com/api/v3/global",
-        "observedAt": "2026-12-22T12:05:33.967Z",
         "status": 200,
         "data": {
           "data": {
-            "active_cryptocurrencies": 20639,
+            "active_cryptocurrencies": 20618,
             "upcoming_icos": 0,
             "ongoing_icos": 49,
             "ended_icos": 3376,
-            "markets": 1523,
+            "markets": 1524,
             "total_market_cap": {
-              "btc": 37088844.652538456,
-              "eth": 0,
-              "ltc": 0,
-              "bch": 0,
-              "bnb": 0,
-              "eos": 0,
-              "xrp": 0,
-              "xlm": 0,
-              "link": 0,
-              "dot": 0,
-              "yfi": 0,
-              "sol": 0,
-              "usd": 1678849748570.9011,
-              "aed": 6165575701626.634,
-              "ars": 2732327965799142,
-              "aud": 2582250550225.1426,
-              "bdt": 210349936384272.12,
-              "bhd": 634056221092.0177,
-              "bmd": 1678849748570.9011,
-              "brl": 9489362433847.303,
-              "cad": 2410626776977.9854,
-              "chf": 1452109338078.1606,
-              "clp": 1687697286745869.8,
-              "cny": 11258030643966.748,
-              "czk": 38330490149521.64,
-              "dkk": 11731096926119.055,
-              "eur": 1569444147005.7812,
-              "gbp": 1312628822117.1416,
-              "gel": 4337472852708.2812,
-              "hkd": 13151873891339.639,
-              "huf": 574608191787516.2,
-              "idr": 30926426988374284,
-              "ils": 5595858039449.098,
-              "inr": 155758048810351.5,
-              "jpy": 271400332079349.03,
-              "krw": 2247188714152163.5,
-              "kwd": 525009893373.092,
-              "lkr": 560566458696594.3,
-              "mmk": 3525500529511463.5,
-              "mxn": 33552077483449.73,
-              "myr": 7010205010132.652,
-              "ngn": 2346360408602691,
-              "nok": 16638903578862.6,
-              "nzd": 3121649864793.2363,
-              "php": 107827487838012.5,
-              "pkr": 464854811460430.5,
-              "pln": 6957554603167.721,
-              "rub": 139006779817817.03,
-              "sar": 6314820407725.341,
-              "sek": 17644858596258.043,
-              "sgd": 2183454902099.8628,
-              "thb": 57187498410444.86,
-              "try": 86387906687712.39,
-              "twd": 55612737346285.375,
-              "uah": 76057155125373.83,
-              "vef": 158631005793224650000,
-              "vnd": 43828476103862550,
-              "zar": 29892628247898.79,
-              "xdr": 1230455842323.5906,
-              "xag": 40893942619.11206,
-              "xau": 467610020.46945286,
-              "bits": 37088844652538.45,
-              "sats": 3708884465253845.5
+              "btc": 37283949.32631084,
+              "eth": 1160178691.0866272,
+              "ltc": 42166742112.009155,
+              "bch": 9717763719.604784,
+              "bnb": 3907660840.23782,
+              "eos": 32325285628473.62,
+              "xrp": 2300651505875.465,
+              "xlm": 15452110627762.033,
+              "link": 229755074250.34015,
+              "dot": 3209276319711.4297,
+              "yfi": 1235859149.8578634,
+              "sol": 29838880043.153393,
+              "usd": 1757318281911.4016,
+              "aed": 6453751390319.622,
+              "ars": 2859966616934155.5,
+              "aud": 2707059190052.136,
+              "bdt": 220007794437053.2,
+              "bhd": 662841125435.8795,
+              "bmd": 1757318281911.4016,
+              "brl": 9947475866587.68,
+              "cad": 2525477249300.513,
+              "chf": 1522118803060.38,
+              "clp": 1787579302725916,
+              "cny": 11781061761934.035,
+              "czk": 40253893484278.62,
+              "dkk": 12297702792906.299,
+              "eur": 1645087149837.1301,
+              "gbp": 1377408914499.8213,
+              "gel": 4540207513146.296,
+              "hkd": 13772323040124.893,
+              "huf": 603843524027361.6,
+              "idr": 32368573466494180,
+              "ils": 5823146511447.123,
+              "inr": 163130915944554.6,
+              "jpy": 284239642155612.06,
+              "krw": 2353309230953360.5,
+              "kwd": 549566146302.1524,
+              "lkr": 586189204065853.5,
+              "mmk": 3690280526099847.5,
+              "mxn": 35134863990072.92,
+              "myr": 7327841503742.352,
+              "ngn": 2458505849576870,
+              "nok": 17469451835569.35,
+              "nzd": 3271437772152.5205,
+              "php": 112789094687324.73,
+              "pkr": 485331678422035.25,
+              "pln": 7293443755692.218,
+              "rub": 144623217622894.3,
+              "sar": 6609093054485.744,
+              "sek": 18472590617024.242,
+              "sgd": 2286945894986.988,
+              "thb": 59837566158224.164,
+              "try": 90488664183729.2,
+              "twd": 58119434316681.11,
+              "uah": 79343003022259.03,
+              "vef": 166078807872942280000,
+              "vnd": 45805247277287640,
+              "zar": 31321912103985.97,
+              "xdr": 1287966685905.3767,
+              "xag": 42430397197.20232,
+              "xau": 487708542.7788711,
+              "bits": 37283949326310.84,
+              "sats": 3728394932631084.5
             },
             "total_volume": {
-              "btc": 1256911.1429913738,
-              "eth": 0,
-              "ltc": 0,
-              "bch": 0,
-              "bnb": 0,
-              "eos": 0,
-              "xrp": 0,
-              "xlm": 0,
-              "link": 0,
-              "dot": 0,
-              "yfi": 0,
-              "sol": 0,
-              "usd": 56894868960.0825,
-              "aed": 208946406255.90295,
-              "ars": 92596399232534.27,
-              "aud": 87510396211.58559,
-              "bdt": 7128590319968.963,
-              "bhd": 21487655844.76123,
-              "bmd": 56894868960.0825,
-              "brl": 321586867823.0742,
-              "cad": 81694204442.40324,
-              "chf": 49210818642.94062,
-              "clp": 57194704919502.125,
-              "cny": 381525612272.5212,
-              "czk": 1298989511175.2263,
-              "dkk": 397557448448.0932,
-              "eur": 53187201034.5608,
-              "gbp": 44483936034.868004,
-              "gel": 146993469655.53116,
-              "hkd": 445706438151.63184,
-              "huf": 19473009900361.57,
-              "idr": 1048071760087471.6,
-              "ils": 189639132474.29892,
-              "inr": 5278515116725.962,
-              "jpy": 9197539173783.496,
-              "krw": 76155419821873.42,
-              "kwd": 17792163421.19699,
-              "lkr": 18997146848971.465,
-              "mmk": 119476380072725.22,
-              "mxn": 1137052945556.5442,
-              "myr": 237570214829.72037,
-              "ngn": 79516268858611.28,
-              "nok": 563879072302.1367,
-              "nzd": 105790205554.63948,
-              "php": 3654186919383.8247,
-              "pkr": 15753556032050.18,
-              "pln": 235785934844.26324,
-              "rub": 4710828070844.326,
-              "sar": 214004189421.8474,
-              "sek": 597970079518.9354,
-              "sgd": 73995532143.93866,
-              "thb": 1938038368821.769,
-              "try": 2927616741710.8555,
-              "twd": 1884670981737.2124,
-              "uah": 2577515872411.057,
-              "vef": 5375877320346424000,
-              "vnd": 1485311837329114.2,
-              "zar": 1013037151468.97,
-              "xdr": 41699159778.747826,
-              "xag": 1385862855.5390668,
-              "xau": 15846927.85145177,
-              "bits": 1256911142991.3738,
-              "sats": 125691114299137.38
+              "btc": 1633587.142241111,
+              "eth": 50832946.25990113,
+              "ltc": 1847525516.7178597,
+              "bch": 425781446.1860364,
+              "bnb": 171213206.22402078,
+              "eos": 1416324502261.921,
+              "xrp": 100802484358.15814,
+              "xlm": 677030456754.3771,
+              "link": 10066662516.76147,
+              "dot": 140613658866.86795,
+              "yfi": 54148867.09450959,
+              "sol": 1307383248.2379198,
+              "usd": 76996471726.50414,
+              "aed": 282769542415.5864,
+              "ars": 125308739473193.81,
+              "aud": 118609137874.62155,
+              "bdt": 9639587830132.84,
+              "bhd": 29042222174.048363,
+              "bmd": 76996471726.50414,
+              "brl": 435846227855.04926,
+              "cad": 110653169447.59361,
+              "chf": 66691263950.62883,
+              "clp": 78322350969634.53,
+              "cny": 516184346454.48364,
+              "czk": 1763714520839.5605,
+              "dkk": 538820847163.2456,
+              "eur": 72079092059.69095,
+              "gbp": 60350835493.36638,
+              "gel": 198928084352.596,
+              "hkd": 603430973479.5786,
+              "huf": 26457256664077.34,
+              "idr": 1418221148322318,
+              "ils": 255139743518.88898,
+              "inr": 7147541277259.005,
+              "jpy": 12453890564993.068,
+              "krw": 103109669733668.06,
+              "kwd": 24079106603.02963,
+              "lkr": 25683736942716.21,
+              "mmk": 161688740802072.34,
+              "mxn": 1539425492622.6326,
+              "myr": 321067587452.3495,
+              "ngn": 107718833910096.55,
+              "nok": 765419769531.9692,
+              "nzd": 143337247737.8339,
+              "php": 4941826662558.123,
+              "pkr": 21264689066430.06,
+              "pln": 319560458514.7749,
+              "rub": 6336630991276.884,
+              "sar": 289575799526.7942,
+              "sek": 809372050469.9681,
+              "sgd": 100201976361.32486,
+              "thb": 2621768360523.328,
+              "try": 3964738741472.276,
+              "twd": 2546488833119.8535,
+              "uah": 3476394317285.8325,
+              "vef": 7276702442799269000,
+              "vnd": 2006945732719020.2,
+              "zar": 1372361936115.2202,
+              "xdr": 56431946071.9025,
+              "xag": 1859077499.9422896,
+              "xau": 21368830.798256684,
+              "bits": 1633587142241.111,
+              "sats": 163358714224111.1
             },
             "market_cap_percentage": {
-              "btc": 54.191833820794145,
-              "eth": 10.686448592402478,
-              "usdt": 10.10101327020944,
-              "usdc": 4.102348344973104,
-              "bnb": 3.4585760406500605,
-              "xrp": 2.822642892778646,
-              "sol": 2.03500005072488,
-              "trx": 1.5743136127673019,
-              "hype": 0.9211419637026361,
-              "steth": 0.8385742703966208
+              "btc": 53.91186868080625,
+              "eth": 10.544792380360507,
+              "usdt": 9.640951528191339,
+              "usdc": 3.901133769124775,
+              "bnb": 3.365489329649856,
+              "xrp": 2.770742500129866,
+              "sol": 1.9990664269001326,
+              "figr_heloc": 1.6888665328022179,
+              "trx": 1.5317346639722063,
+              "hype": 0.8849318285867
             },
-            "market_cap_change_percentage_24h_usd": -3.008159845654378,
-            "volume_change_percentage_24h_usd": 14.090877175100362,
-            "updated_at": 1797940677,
+            "market_cap_change_percentage_24h_usd": 1.6791581690876227,
+            "volume_change_percentage_24h_usd": 35.41866064057261,
+            "updated_at": 1798027359,
             "fear_and_greed_index": {
-              "value": 14,
+              "value": 25,
               "sentiment": "extreme_fear"
             }
           }
@@ -2819,37 +2778,30 @@
     },
     "sourceDates": [
       {
-        "url": "https://www.federalreserve.gov/releases/h15/",
-        "publicationDate": "2026-12-21",
-        "latestObservationDate": "2026-12-18",
-        "role": "Macro background from a fresh statistical release, not a claim of a new rate move or proven cause of crypto prices."
-      },
-      {
-        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
-        "publicationDate": "2026-12-21",
-        "announcementDate": "2026-12-21",
-        "transactionPeriod": {
-          "start": "2026-12-14",
-          "end": "2026-12-20"
-        },
-        "corroboratingPublicationTime": "2026-12-21T13:52:00Z",
-        "corroboratingUrl": "https://fr.benzinga.com/quote/cryptocurrency/26/12/64334835/strategy-triples-bitcoin-buying-ahead-of-christmas-adds-1500-btc"
-      },
-      {
-        "url": "https://levin.house.gov/media/press-releases/rep-mike-levins-bipartisan-death-bets-act-heads-to-presidents-desk",
-        "publicationDate": "2026-12-21",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+        "publicationDate": "2026-12-22",
         "eventDate": "2026-12-21",
-        "housePassageTime": "2026-12-21T17:57:09Z",
-        "event": "House passage; no assertion of presidential signature."
+        "note": "Fresh announcement of an earlier filing. Exact release time not exposed; contemporaneous reporting dated December 22 at 20:58 EST."
       },
       {
-        "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-seizure-48-web-domains-used-ponzi-scheme-targeting",
-        "publicationDate": "2026-12-21",
-        "eventDate": "2026-12-21",
-        "event": "Announcement of domain seizures; no exact time exposed."
+        "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex991-final_circlexvaria.htm",
+        "publicationDate": "2026-12-22",
+        "eventDate": "2026-12-22",
+        "corroboratingPublicationTime": "2026-12-22T15:00:21Z"
+      },
+      {
+        "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/",
+        "publicationDate": "2026-12-22",
+        "eventDate": "2026-12-22",
+        "note": "Issuer release has calendar date, no exact clock time."
+      },
+      {
+        "url": "https://www.bea.gov/taxonomy/term/706?page=0",
+        "eventDate": "2026-12-23",
+        "status": "Scheduled release, pending at research time"
       }
     ],
-    "etoro": "Omitted: public etoro-positions.json verifiedAt 2026-12-09T04:14:24.936671Z is outside 24 hours.",
+    "etoro": "Omitted because verifiedAt 2026-12-09T04:14:24.936671Z is outside 24 hours.",
     "editorialChecks": {
       "overallMarket": true,
       "distinctFreshDevelopments": 3,
