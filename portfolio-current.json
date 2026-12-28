@@ -1,7 +1,7 @@
 {
   "source": "DeBank public profile pages",
-  "verifiedAt": "2026-12-28T09:59:30.002Z",
-  "totalPortfolioUSD": 30555,
+  "verifiedAt": "2026-12-28T15:37:22.482Z",
+  "totalPortfolioUSD": 30736,
   "wallets": {
     "activeTreasury": "0xaa1e4Cc6d033918525e0D0b89bE790a6C932bAc9",
     "coldStorageSafe": "0x3e33Be1294d66D8B468407416f2DA777802a531d"
@@ -12,87 +12,87 @@
     "coldStorageSafeUrl": "https://debank.com/profile/0x3e33Be1294d66D8B468407416f2DA777802a531d"
   },
   "reconciliation": {
-    "walletBalancesUSD": 22092,
-    "productivePositionsUSD": 8463,
-    "reportedNetPortfolioUSD": 30555
+    "walletBalancesUSD": 22215,
+    "productivePositionsUSD": 8521,
+    "reportedNetPortfolioUSD": 30736
   },
   "activeTreasury": {
-    "walletUSD": 3701,
-    "defiUSD": 4055,
-    "totalUSD": 7756,
+    "walletUSD": 3719,
+    "defiUSD": 4076,
+    "totalUSD": 7795,
     "tokens": [
       {
         "symbol": "cbETH",
         "balance": 0.9173,
-        "balanceUSD": 1610.74,
+        "balanceUSD": 1617.47,
         "network": "Base"
       },
       {
         "symbol": "ETH",
         "balance": 0.6792,
-        "balanceUSD": 1043.78,
+        "balanceUSD": 1050.02,
         "network": "Base"
       },
       {
         "symbol": "UP",
         "balance": 3444375.7134,
-        "balanceUSD": 274.07,
+        "balanceUSD": 272.5,
         "network": "Base"
       },
       {
         "symbol": "WETH",
         "balance": 0.143,
-        "balanceUSD": 219.81,
+        "balanceUSD": 221.12,
         "network": "Base"
       },
       {
         "symbol": "NVDAc",
         "balance": 1.2449,
-        "balanceUSD": 171.88,
+        "balanceUSD": 174.46,
         "network": "Base"
       },
       {
         "symbol": "ARC",
         "balance": 265743.7071,
-        "balanceUSD": 165.49,
+        "balanceUSD": 166.45,
         "network": "Base"
       },
       {
         "symbol": "cbZEC",
         "balance": 0.199,
-        "balanceUSD": 155.37,
+        "balanceUSD": 157.32,
         "network": "Base"
       },
       {
         "symbol": "AERO",
         "balance": 128.3226,
-        "balanceUSD": 50.95,
+        "balanceUSD": 50.5,
         "network": "Base"
       },
       {
         "symbol": "AERO",
         "balance": 10.9087,
-        "balanceUSD": 4.33,
+        "balanceUSD": 4.29,
         "network": "Base"
       }
     ],
     "apps": [
       {
         "name": "Beefy",
-        "balanceUSD": 1925,
+        "balanceUSD": 1931,
         "network": "Base",
         "type": "Yield"
       },
       {
         "name": "Aave V3",
-        "balanceUSD": 1096,
+        "balanceUSD": 1109,
         "network": "Base",
         "type": "Lending",
-        "healthFactor": 1.59
+        "healthFactor": 1.6
       },
       {
         "name": "Hyperliquid",
-        "balanceUSD": 482,
+        "balanceUSD": 483,
         "network": "Hyperliquid",
         "type": "DeFi"
       },
@@ -135,44 +135,44 @@
       }
     ],
     "hyperliquid": {
-      "accountValue": 482,
+      "accountValue": 483,
       "positions": []
     },
-    "change24h": -2.92
+    "change24h": 0.5
   },
   "coldStorage": {
-    "walletUSD": 18391,
-    "defiUSD": 4408,
-    "totalUSD": 22799,
+    "walletUSD": 18496,
+    "defiUSD": 4445,
+    "totalUSD": 22941,
     "tokens": [
       {
         "symbol": "ARC",
         "balance": 27526700.7523,
-        "balanceUSD": 17142.48,
+        "balanceUSD": 17241.05,
         "network": "Base"
       },
       {
         "symbol": "WETH",
         "balance": 0.6517,
-        "balanceUSD": 1001.49,
+        "balanceUSD": 1007.48,
         "network": "Base"
       },
       {
         "symbol": "ETH",
         "balance": 0.1399,
-        "balanceUSD": 215.07,
+        "balanceUSD": 216.35,
         "network": "Base"
       },
       {
         "symbol": "UP",
         "balance": 343113.0277,
-        "balanceUSD": 27.3,
+        "balanceUSD": 27.14,
         "network": "Base"
       },
       {
         "symbol": "DAG",
         "balance": 10800.6148,
-        "balanceUSD": 5.01,
+        "balanceUSD": 4.35,
         "network": "Base"
       },
       {
@@ -191,16 +191,16 @@
     "apps": [
       {
         "name": "Aerodrome",
-        "balanceUSD": 3411,
+        "balanceUSD": 3431,
         "network": "Base",
         "type": "Liquidity Pool"
       },
       {
         "name": "Aave V3",
-        "balanceUSD": 997,
+        "balanceUSD": 1014,
         "network": "Base",
         "type": "Lending",
-        "healthFactor": 1.27
+        "healthFactor": 1.28
       },
       {
         "name": "Merkl",
@@ -210,6 +210,6 @@
       }
     ],
     "hyperliquid": null,
-    "change24h": -3.37
+    "change24h": 0.62
   }
 }
